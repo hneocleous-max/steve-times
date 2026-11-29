@@ -1,18 +1,18 @@
 {
   "weather": {
     "today": {
-      "date": "2026-11-28",
-      "code": 3,
-      "max": 23,
-      "min": 15,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
-    },
-    "tomorrow": {
       "date": "2026-11-29",
       "code": 95,
       "max": 19,
+      "min": 15,
+      "desc": "Thunderstorms",
+      "icon": "⛈️",
+      "masthead": "Stormy weather"
+    },
+    "tomorrow": {
+      "date": "2026-11-30",
+      "code": 95,
+      "max": 18,
       "min": 13,
       "desc": "Thunderstorms",
       "icon": "⛈️",
@@ -21,63 +21,63 @@
   },
   "local": [
     {
-      "title": "Understanding the wounded child behind the adult’s behaviour",
-      "link": "https://cyprus-mail.com/2026/11/28/understanding-the-wounded-child-behind-the-adults-behaviour",
+      "title": "Houthis threaten to retaliate after Saudi strikes on Yemeni port",
+      "link": "https://cyprus-mail.com/2026/11/29/houthis-threaten-to-retaliate-after-saudi-strikes-on-yemeni-port",
       "summary": ""
     },
     {
-      "title": "Severe weather conditions expected from Monday",
-      "link": "https://cyprus-mail.com/2026/11/28/severe-weather-conditions-expected-from-monday",
+      "title": "Spaniards head to the polls with far right in sight of power",
+      "link": "https://cyprus-mail.com/2026/11/29/spanish-head-to-the-polls-with-far-right-in-sight-of-power",
       "summary": ""
     },
     {
-      "title": "Capital Intelligence affirms Bank of Cyprus at BBB with stable outlook",
-      "link": "https://cyprus-mail.com/2026/11/28/capital-intelligence-affirms-bank-of-cyprus-at-bbb-with-stable-outlook",
+      "title": "Akel will not back a presidential candidate who offers ‘only a change of face’",
+      "link": "https://cyprus-mail.com/2026/11/29/akel-will-not-back-a-presidential-candidate-who-offers-only-a-change-of-face",
       "summary": ""
     },
     {
-      "title": "Brazil zoo hails birth of Spix’s macaw chick as boost for species’ recovery",
-      "link": "https://cyprus-mail.com/2026/11/28/brazil-zoo-hails-birth-of-spixs-macaw-chick-as-boost-for-species-recovery",
+      "title": "Pakistan deploys troops to Saudi after Mecca Alliance summit",
+      "link": "https://cyprus-mail.com/2026/11/29/pakistan-deploys-troops-to-saudi-after-mecca-alliance-summit",
       "summary": ""
     },
     {
-      "title": "Date for trilateral meeting announced early next week",
-      "link": "https://cyprus-mail.com/2026/11/28/date-for-trilateral-meeting-announced-early-next-week",
+      "title": "Cyprus needs commitments not crossings",
+      "link": "https://cyprus-mail.com/2026/11/29/cyprus-needs-commitments-not-crossings",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Ten students killed and over 100 injured in explosion in Afghanistan, official says",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli leadership rivals begin talks to break election deadlock",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
+      "title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably",
-    "link": "https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html",
-    "summary": "The smartJAN project, developed by the eVIDA research group at the University of Deusto in collaboration with Kernet and Fundación Miranda, has completed the development of a functional prototype capable of detecting the presence of LTPs (lipid transfer proteins), a family of plant proteins that includes allergens capable of triggering severe allergic reactions. These allergens are particularly relevant in the Mediterranean region.",
+    "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
+    "link": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
+    "summary": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to power dramatic solar flares and has also been recreated in lab experiments on Earth.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-11-28T11:30:13.376Z"
+  "generated_at": "2026-11-29T09:59:16.628Z"
 }
