@@ -1,83 +1,83 @@
 {
   "weather": {
     "today": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "code": 95,
       "max": 19,
-      "min": 15,
+      "min": 13,
       "desc": "Thunderstorms",
       "icon": "⛈️",
       "masthead": "Stormy weather"
     },
     "tomorrow": {
-      "date": "2026-11-30",
-      "code": 95,
+      "date": "2026-12-01",
+      "code": 80,
       "max": 18,
-      "min": 13,
-      "desc": "Thunderstorms",
-      "icon": "⛈️",
-      "masthead": "Stormy weather"
+      "min": 15,
+      "desc": "Light showers",
+      "icon": "🌦️",
+      "masthead": "Passing showers"
     }
   },
   "local": [
     {
-      "title": "Storm Argos batters Famagusta district with hail and flooding",
-      "link": "https://cyprus-mail.com/2026/11/29/storm-argos-batters-famagusta-district-with-hail-and-flooding",
+      "title": "What’s the one thing you find annoying in Cyprus?",
+      "link": "https://cyprus-mail.com/2026/11/30/whats-the-one-thing-you-find-annoying-in-cyprus",
       "summary": ""
     },
     {
-      "title": "Nvidia’s Huang: is he too big to fail?",
-      "link": "https://cyprus-mail.com/2026/11/29/nvidias-huang-is-he-too-big-to-fail",
+      "title": "Court cancels Christodoulides’ summons in usurpation trial",
+      "link": "https://cyprus-mail.com/2026/11/30/court-cancels-christodoulides-summons-in-usurpation-trial",
       "summary": ""
     },
     {
-      "title": "Astronomers spot record-setting quasar in the early universe",
-      "link": "https://cyprus-mail.com/2026/11/29/astronomers-spot-record-setting-quasar-in-the-early-universe",
+      "title": "South Africa cry foul over late refereeing call after defeat by champions France",
+      "link": "https://cyprus-mail.com/2026/11/30/south-africa-cry-foul-over-late-refereeing-call-after-defeat-by-champions-france",
       "summary": ""
     },
     {
-      "title": "More than six in 10 children in Cyprus born by caesarean",
-      "link": "https://cyprus-mail.com/2026/11/29/more-than-six-in-10-children-in-cyprus-are-born-by-caesarean",
+      "title": "Belgian and Israeli tourists top spending charts as September revenue hits €554.1m",
+      "link": "https://cyprus-mail.com/2026/11/30/belgian-and-israeli-tourists-top-spending-charts-as-september-revenue-hits-e554-1m",
       "summary": ""
     },
     {
-      "title": "Chicken, pasta, repeat: patients describe hospital meals",
-      "link": "https://cyprus-mail.com/2026/11/29/chicken-pasta-repeat-patients-describe-hospital-meals",
+      "title": "Teacher appointment bill to be tabled by the end of the year",
+      "link": "https://cyprus-mail.com/2026/11/30/teacher-appointment-bill-to-be-tabled-by-the-end-of-the-year",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Israeli leadership rivals hold talks to break election deadlock",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "title": "Kim Jong Un to visit China, says state media",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
-    "link": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html",
-    "summary": "An earthquake with a preliminary magnitude of 5 rattled a swath of Southern California on Saturday morning, but there were no immediate reports of injuries or significant damage.",
+    "title": "Freeze-dried poutine headed for International Space Station",
+    "link": "https://phys.org/news/2026-11-dried-poutine-international-space-station.html",
+    "summary": "Poutine, the famous Canadian gravy-soaked french fry dish, will soon be headed to the International Space Station as \"a special treat\" for astronaut Joshua Kutryk, the Canadian Space Agency (CSA) said Friday.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-11-29T11:42:15.650Z"
+  "generated_at": "2026-11-30T11:16:06.298Z"
 }
