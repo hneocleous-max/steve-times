@@ -1,22 +1,22 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-03",
-      "code": 3,
-      "max": 20,
-      "min": 9,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
-    },
-    "tomorrow": {
       "date": "2026-12-04",
       "code": 80,
-      "max": 18,
-      "min": 6,
+      "max": 17,
+      "min": 7,
       "desc": "Light showers",
       "icon": "🌦️",
       "masthead": "Passing showers"
+    },
+    "tomorrow": {
+      "date": "2026-12-05",
+      "code": 3,
+      "max": 18,
+      "min": 10,
+      "desc": "Overcast",
+      "icon": "☁️",
+      "masthead": "Cloudy skies"
     }
   },
   "local": [
@@ -79,5 +79,5 @@
     "summary": "Universities are constantly working to improve their teaching. Yet even with good ideas, committed teachers and support from management, achieving lasting change can be difficult. What determines whether an educational initiative becomes part of everyday practice or gradually fades away?",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-04T02:57:17.973Z"
+  "generated_at": "2026-12-04T04:01:22.475Z"
 }
