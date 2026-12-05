@@ -1,15 +1,6 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-04",
-      "code": 80,
-      "max": 17,
-      "min": 7,
-      "desc": "Light showers",
-      "icon": "🌦️",
-      "masthead": "Passing showers"
-    },
-    "tomorrow": {
       "date": "2026-12-05",
       "code": 3,
       "max": 18,
@@ -17,67 +8,76 @@
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
+    },
+    "tomorrow": {
+      "date": "2026-12-06",
+      "code": 80,
+      "max": 16,
+      "min": 9,
+      "desc": "Light showers",
+      "icon": "🌦️",
+      "masthead": "Passing showers"
     }
   },
   "local": [
     {
-      "title": "Avakoum monastery failed to pay VAT, court hears",
-      "link": "https://cyprus-mail.com/2026/12/04/avakoum-monastery-failed-to-pay-vat-court-hears",
+      "title": "Govt insists Christodoulides not compromised in Vasilikos scandal",
+      "link": "https://cyprus-mail.com/2026/12/05/govt-insists-christodoulides-not-compromised-in-vasilikos-scandal",
       "summary": ""
     },
     {
-      "title": "Our View: Tragedy does not keep office hours",
-      "link": "https://cyprus-mail.com/2026/12/04/our-view-tragedy-does-not-keep-office-hours",
+      "title": "Militants kill 5 at Pakistan gold mine, foreign hostages held, 950 rescued",
+      "link": "https://cyprus-mail.com/2026/12/05/militants-kill-5-at-pakistan-gold-mine-foreign-hostages-held-950-rescued",
       "summary": ""
     },
     {
-      "title": "Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows",
-      "link": "https://cyprus-mail.com/2026/12/03/polish-defence-chief-warns-nato-lacks-air-defence-to-handle-russian-threats-letter-shows",
+      "title": "Fourth remand over Limassol prisoner phone probe",
+      "link": "https://cyprus-mail.com/2026/12/05/fourth-remand-over-limassol-prisoner-phone-probe",
       "summary": ""
     },
     {
-      "title": "Archaeologists find two royal tombs at Maya sites in Guatemala",
-      "link": "https://cyprus-mail.com/2026/12/03/archaeologists-find-two-royal-tombs-at-maya-sites-in-guatemala",
+      "title": "Swedish national wanted over plot to torture and kill five people for €1m",
+      "link": "https://cyprus-mail.com/2026/12/05/swedish-national-wanted-over-plot-to-torture-and-kill-five-people-for-e1m",
       "summary": ""
     },
     {
-      "title": "German cyber chief warns firms, state ill-prepared for AI attacks",
-      "link": "https://cyprus-mail.com/2026/12/03/german-cyber-chief-warns-firms-state-ill-prepared-for-ai-attacks",
+      "title": "Who should pay for Cyprus’ water security?",
+      "link": "https://cyprus-mail.com/2026/12/05/who-should-pay-for-cyprus-water-security",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Number of billionaires hits record high, banking giant says",
-      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Sustainable change in teaching takes more than dedicated individuals",
-    "link": "https://phys.org/news/2026-12-sustainable-dedicated-individuals.html",
-    "summary": "Universities are constantly working to improve their teaching. Yet even with good ideas, committed teachers and support from management, achieving lasting change can be difficult. What determines whether an educational initiative becomes part of everyday practice or gradually fades away?",
+    "title": "Online sexual activities' positive effects are often overlooked, survey suggests",
+    "link": "https://phys.org/news/2026-12-online-sexual-positive-effects-overlooked.html",
+    "summary": "While societal attitudes—and much of the research—about online sexual activities focus on harmful effects and negative stereotypes about those who participate in them, researchers at the University of Illinois Urbana-Champaign found in a new study that these activities can provide psychosocial benefits similar to those of other leisure activities, including relaxation, self-expression and intrinsic pleasure. In addition to being emotionally and socially rewarding, cybersex may also foster egalitarian beliefs about women's sexuality, eroding societal sexual double standards, the researchers sai",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-04T04:01:22.475Z"
+  "generated_at": "2026-12-05T10:22:11.097Z"
 }
