@@ -1,15 +1,6 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-05",
-      "code": 3,
-      "max": 18,
-      "min": 10,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
-    },
-    "tomorrow": {
       "date": "2026-12-06",
       "code": 80,
       "max": 16,
@@ -17,67 +8,76 @@
       "desc": "Light showers",
       "icon": "🌦️",
       "masthead": "Passing showers"
+    },
+    "tomorrow": {
+      "date": "2026-12-07",
+      "code": 3,
+      "max": 14,
+      "min": 7,
+      "desc": "Overcast",
+      "icon": "☁️",
+      "masthead": "Cloudy skies"
     }
   },
   "local": [
     {
-      "title": "Astronomers observe a huge puffy star merge with smaller companion",
-      "link": "https://cyprus-mail.com/2026/12/05/astronomers-observe-a-huge-puffy-star-merge-with-smaller-companion",
+      "title": "Kombos discusses ‘regional, international issues’ with Iraq’s Hussein",
+      "link": "https://cyprus-mail.com/2026/12/06/kombos-discusses-regional-international-issues-with-iraqs-hussein",
       "summary": ""
     },
     {
-      "title": "Cyprus and UK deepen shipping links",
-      "link": "https://cyprus-mail.com/2026/12/05/cyprus-and-uk-deepen-shipping-links",
+      "title": "Can Averof heal the great schism of Disy?",
+      "link": "https://cyprus-mail.com/2026/12/06/can-averof-heal-the-great-schism-of-disy",
       "summary": ""
     },
     {
-      "title": "Stair climbers are said to boost fitness, strength and bone health",
-      "link": "https://cyprus-mail.com/2026/12/05/stair-climbers-are-said-to-boost-fitness-strength-and-bone-health",
+      "title": "Win-win: Making remote work work for everyone",
+      "link": "https://cyprus-mail.com/2026/12/06/win-win-making-remote-work-work-for-everyone",
       "summary": ""
     },
     {
-      "title": "Luigi Mangione suggests 25-year sentence for health insurance CEO killing",
-      "link": "https://cyprus-mail.com/2026/12/05/luigi-mangione-suggests-25-year-sentence-for-health-insurance-ceo-killing",
+      "title": "Five water heaters stolen from apartment block",
+      "link": "https://cyprus-mail.com/2026/12/06/five-water-heaters-stolen-from-apartment-block",
       "summary": ""
     },
     {
-      "title": "Channel 4 shakes up board amid documentary tensions",
-      "link": "https://cyprus-mail.com/2026/12/05/channel-4-shakes-up-board-amid-documentary-tensions",
+      "title": "A totally absurd banking regulation",
+      "link": "https://cyprus-mail.com/2026/12/06/a-totally-absurd-banking-regulation",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "summary": ""
+    },
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "summary": ""
+    },
+    {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "summary": ""
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": ""
-    },
-    {
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-      "summary": ""
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": ""
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
-    "link": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
-    "summary": "Mars is a geologist's dream, with its giant volcanoes, vast canyons and landscape pockmarked with impact craters. Inside some of these, scientists have identified an unusual group of glaciers that could reveal more about the planet's climatic past. Understanding these ice deposits may also help identify potential water resources for future human missions to the Red Planet.",
+    "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
+    "link": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
+    "summary": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model supercooled liquid is tuned by density from \"strong\" to \"fragile\" behavior. In the strong regime, fluctuations in the jump rate were controlled by distance changes among a small group of nearby neighbors. In the fragile regime, they depended on rearrangements reaching farther into the surrounding structure. For the smaller particles at the lowest temperature studied, they also d",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-05T11:40:13.299Z"
+  "generated_at": "2026-12-06T10:02:47.324Z"
 }
