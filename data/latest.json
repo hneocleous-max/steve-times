@@ -1,83 +1,83 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-06",
-      "code": 80,
-      "max": 16,
-      "min": 9,
-      "desc": "Light showers",
-      "icon": "🌦️",
-      "masthead": "Passing showers"
+      "date": "2026-12-07",
+      "code": 2,
+      "max": 13,
+      "min": 7,
+      "desc": "Partly cloudy",
+      "icon": "⛅",
+      "masthead": "Fair skies"
     },
     "tomorrow": {
-      "date": "2026-12-07",
-      "code": 3,
-      "max": 14,
-      "min": 7,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
+      "date": "2026-12-08",
+      "code": 2,
+      "max": 12,
+      "min": 4,
+      "desc": "Partly cloudy",
+      "icon": "⛅",
+      "masthead": "Fair skies"
     }
   },
   "local": [
     {
-      "title": "Syria’s Aleppo to draw up to 500 MW of electricity from Turkish grid",
-      "link": "https://cyprus-mail.com/2026/12/06/syrias-aleppo-to-draw-up-to-500-mw-of-electricity-from-turkish-grid",
+      "title": "Paphos fishermen warn of declining fish populations",
+      "link": "https://cyprus-mail.com/2026/12/07/paphos-fishermen-warn-of-declining-fish-populations",
       "summary": ""
     },
     {
-      "title": "Maya stucco heads offer glimpse of ancient artistry in Guatemala",
-      "link": "https://cyprus-mail.com/2026/12/06/maya-stucco-heads-offer-glimpse-of-ancient-artistry-in-guatemala",
+      "title": "Unpaid grants, private detectives and the fight to recover €3.15 million",
+      "link": "https://cyprus-mail.com/2026/12/07/unpaid-grants-private-detectives-and-the-fight-to-recover-e3-15-million",
       "summary": ""
     },
     {
-      "title": "France, Baltic nations urge Russia to agree to immediate ceasefire to start peace talks on Ukraine",
-      "link": "https://cyprus-mail.com/2026/12/06/france-baltic-nations-urge-russia-to-agree-to-immediate-ceasefire-to-start-peace-talks-on-ukraine",
+      "title": "German court gives 9-1/2-year sentence in ‘White Tiger’ online murder case",
+      "link": "https://cyprus-mail.com/2026/12/07/german-court-gives-9-1-2-year-sentence-in-white-tiger-online-murder-case",
       "summary": ""
     },
     {
-      "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
-      "link": "https://cyprus-mail.com/2026/12/06/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028",
+      "title": "Cyprus bids to become ‘regional space hub’",
+      "link": "https://cyprus-mail.com/2026/12/07/cyprus-bids-to-become-regional-space-hub",
       "summary": ""
     },
     {
-      "title": "Protaras Riviera says ‘welcome in every season’ with new winter guide",
-      "link": "https://cyprus-mail.com/2026/12/06/protaras-riviera-says-welcome-in-every-season-with-new-winter-guide",
+      "title": "Larnaca and Paphos airports stay busy as Cyprus air travel hits new heights",
+      "link": "https://cyprus-mail.com/2026/12/07/larnaca-and-paphos-airports-stay-busy-as-cyprus-air-travel-hits-new-heights",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
-    "link": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
-    "summary": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model supercooled liquid is tuned by density from \"strong\" to \"fragile\" behavior. In the strong regime, fluctuations in the jump rate were controlled by distance changes among a small group of nearby neighbors. In the fragile regime, they depended on rearrangements reaching farther into the surrounding structure. For the smaller particles at the lowest temperature studied, they also d",
+    "title": "Trapped-ion detector mimics the time-like Unruh effect",
+    "link": "https://phys.org/news/2026-12-ion-detector-mimics-unruh-effect.html",
+    "summary": "First described by Canadian physicist William Unruh in 1976, the Unruh effect is a fascinating prediction that comes from applying the theory of relativity to quantum mechanics. In its standard form, it predicts that a detector accelerating through empty space should sense its surroundings as a warm bath of particles.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-06T11:37:29.839Z"
+  "generated_at": "2026-12-07T11:09:46.231Z"
 }
