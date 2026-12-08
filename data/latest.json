@@ -1,83 +1,83 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-07",
-      "code": 3,
-      "max": 13,
-      "min": 7,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
+      "date": "2026-12-08",
+      "code": 2,
+      "max": 11,
+      "min": 4,
+      "desc": "Partly cloudy",
+      "icon": "⛅",
+      "masthead": "Fair skies"
     },
     "tomorrow": {
-      "date": "2026-12-08",
-      "code": 1,
-      "max": 12,
-      "min": 4,
-      "desc": "Mainly clear",
-      "icon": "🌤️",
-      "masthead": "Fine weather"
+      "date": "2026-12-09",
+      "code": 2,
+      "max": 15,
+      "min": 2,
+      "desc": "Partly cloudy",
+      "icon": "⛅",
+      "masthead": "Fair skies"
     }
   },
   "local": [
     {
-      "title": "Cyprus government surplus hits €1.54 billion as tax revenues climb",
-      "link": "https://cyprus-mail.com/2026/12/07/cyprus-government-surplus-hits-e1-54-billion-as-tax-revenues-climb",
+      "title": "Remand renewed in Vasiliko gas terminal investigation",
+      "link": "https://cyprus-mail.com/2026/12/08/remand-renewed-in-vasiliko-gas-terminal-investigation",
       "summary": ""
     },
     {
-      "title": "Harmanci holds on in Nicosia despite opposition scare",
-      "link": "https://cyprus-mail.com/2026/12/07/harmanci-holds-on-in-nicosia-despite-opposition-scare",
+      "title": "Greece to start talks on extending its EEZ with Egypt",
+      "link": "https://cyprus-mail.com/2026/12/08/greece-to-start-talks-on-extending-its-eez-with-egypt",
       "summary": ""
     },
     {
-      "title": "Rain turns 1,000 Gaza displacement camps into disaster areas",
-      "link": "https://cyprus-mail.com/2026/12/07/rain-turns-1000-gaza-displacement-camps-into-disaster-areas",
+      "title": "From Old Trafford to the Outback: Rooney crowned King of the Jungle",
+      "link": "https://cyprus-mail.com/2026/12/08/from-old-trafford-to-the-outback-rooney-crowned-king-of-the-jungle",
       "summary": ""
     },
     {
-      "title": "Two years after Assad’s fall, Syrians rebuild largely on their own",
-      "link": "https://cyprus-mail.com/2026/12/07/two-years-after-assads-fall-syrians-rebuild-largely-on-their-own",
+      "title": "AfD to lead Germany’s first far-right state government since WW2",
+      "link": "https://cyprus-mail.com/2026/12/08/afd-falls-one-vote-short-in-saxony-anhalt-premier-vote",
       "summary": ""
     },
     {
-      "title": "In London, Zelenskiy says Russia wants to destroy UK’s financial centre",
-      "link": "https://cyprus-mail.com/2026/12/07/in-london-zelenskiy-says-russia-wants-to-destroy-uks-financial-centre",
+      "title": "Ten years of R&D progress in Cyprus still leaves island far behind EU average",
+      "link": "https://cyprus-mail.com/2026/12/08/ten-years-of-rd-progress-in-cyprus-still-leaves-island-far-behind-eu-average",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "title": "North Koreans told to use app to donate for warships",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Disability employment holds above post-COVID average",
-    "link": "https://phys.org/news/2026-12-disability-employment-covid-average.html",
-    "summary": "Despite a slight decline in employment in November, people with disabilities continued to demonstrate strong engagement in the labor force, according to the National Trends in Disability Employment (nTIDE) Jobs Report. The employment-to-population ratio remained above the 2023 to 2025 post-COVID average of 37.4%, while labor force participation data suggest that many people with disabilities who lost jobs continued actively seeking employment. These trends come as the broader U.S. labor market remained relatively stable.",
+    "title": "Different DNA markers yield conflicting accounts of shark evolution",
+    "link": "https://phys.org/news/2026-12-dna-markers-yield-conflicting-accounts.html",
+    "summary": "Sharks are a group of vertebrates with skeletons made primarily of flexible cartilage, as opposed to bone. This group includes species with remarkably different shapes, average sizes and lifestyles, such as the huge whale shark (Rhincodon typus) and small cookiecutter shark (Isistius brasiliensis).",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-07T12:56:35.490Z"
+  "generated_at": "2026-12-08T12:56:50.535Z"
 }
