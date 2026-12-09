@@ -1,83 +1,83 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-08",
-      "code": 2,
-      "max": 11,
-      "min": 4,
-      "desc": "Partly cloudy",
-      "icon": "⛅",
-      "masthead": "Fair skies"
+      "date": "2026-12-09",
+      "code": 3,
+      "max": 14,
+      "min": 1,
+      "desc": "Overcast",
+      "icon": "☁️",
+      "masthead": "Cloudy skies"
     },
     "tomorrow": {
-      "date": "2026-12-09",
-      "code": 2,
-      "max": 15,
-      "min": 2,
-      "desc": "Partly cloudy",
-      "icon": "⛅",
-      "masthead": "Fair skies"
+      "date": "2026-12-10",
+      "code": 3,
+      "max": 17,
+      "min": 5,
+      "desc": "Overcast",
+      "icon": "☁️",
+      "masthead": "Cloudy skies"
     }
   },
   "local": [
     {
-      "title": "Cyprus hotels roll out Christmas and New Year packages",
-      "link": "https://cyprus-mail.com/2026/12/08/cyprus-hotels-roll-out-christmas-and-new-year-packages",
+      "title": "Six private schools operating without licences in Limassol and Paphos",
+      "link": "https://cyprus-mail.com/2026/12/09/six-private-schools-operating-without-licences-in-limassol-and-paphos",
       "summary": ""
     },
     {
-      "title": "Christmas at Bar-M, Minthis – Festive Cocktails, Fireside Gatherings & Live Music",
-      "link": "https://cyprus-mail.com/2026/12/08/christmas-at-bar-m-minthis-festive-cocktails-fireside-gatherings-live-music",
+      "title": "Court to examine relevance of electronic evidence in golden passports trial",
+      "link": "https://cyprus-mail.com/2026/12/09/court-to-examine-relevance-of-electronic-evidence-in-golden-passports-trial",
       "summary": ""
     },
     {
-      "title": "Why delivery costs matter for Christmas shoppers in Cyprus",
-      "link": "https://cyprus-mail.com/2026/12/08/why-delivery-costs-matter-for-christmas-shoppers-in-cyprus",
+      "title": "Teacher appointment bill approved by cabinet",
+      "link": "https://cyprus-mail.com/2026/12/09/teacher-appointment-bill-approved-by-cabinet",
       "summary": ""
     },
     {
-      "title": "‘No timeframe for completion of Vasiliko gas terminal investigation’",
-      "link": "https://cyprus-mail.com/2026/12/08/no-timeframe-for-completion-of-vasiliko-gas-terminal-investigation",
+      "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022",
+      "link": "https://cyprus-mail.com/2026/12/09/putin-vows-to-take-two-ukrainian-regions-russia-has-struggled-to-conquer-since-2022",
       "summary": ""
     },
     {
-      "title": "MPs call for state intervention over refugee housing scheme delays",
-      "link": "https://cyprus-mail.com/2026/12/08/mps-call-for-state-intervention-over-refugee-housing-scheme-delays",
+      "title": "TSO announces further power cuts for Wednesday evening",
+      "link": "https://cyprus-mail.com/2026/12/09/tso-announces-further-power-cuts-for-wednesday-evening",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Cold-air pool at Senjōgahara in Oku-Nikko reverses typical elevational patterns in forest phenology",
-    "link": "https://phys.org/news/2026-12-cold-air-pool-senjgahara-oku.html",
-    "summary": "Temperature exerts a strong impact on the timing of spring leaf emergence and autumn leaf coloration. In mountainous regions, temperatures generally decrease with increasing elevation, causing later spring leaf emergence and earlier autumn coloration at higher elevations. Nevertheless, on clear, calm nights, cold air flows downslope and accumulates in basins and valley bottoms, forming cold-air pools. Consequently, areas at lower elevations can become colder than the surrounding slopes. Although cold-air pools are common in Japan, where about 70% of the land area is mountainous, their impact o",
+    "title": "AHR activation boosts metabolism but blunts microbe capture in human immune cells",
+    "link": "https://phys.org/news/2026-12-ahr-boosts-metabolism-blunts-microbe.html",
+    "summary": "Altering the metabolism of an immune cell can also modify its defensive capacity. A new study could help us better understand the relationship between metabolism and the immune response and open up new avenues for tackling inflammatory, immunological and metabolic diseases.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-08T14:05:25.404Z"
+  "generated_at": "2026-12-09T14:28:15.019Z"
 }
