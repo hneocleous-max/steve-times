@@ -1,19 +1,19 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "code": 3,
-      "max": 14,
-      "min": 1,
+      "max": 17,
+      "min": 4,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
     },
     "tomorrow": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "code": 3,
-      "max": 17,
-      "min": 5,
+      "max": 18,
+      "min": 7,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
@@ -21,63 +21,63 @@
   },
   "local": [
     {
-      "title": "More Israeli sports teams seek to play international matches in Cyprus",
-      "link": "https://cyprus-mail.com/2026/12/09/more-israeli-sports-teams-seek-to-play-international-matches-in-cyprus",
+      "title": "Van calling for Christodoulides’ arrest circles New York ahead of UN talks",
+      "link": "https://cyprus-mail.com/2026/12/10/van-calling-for-christodoulides-arrest-circles-new-york-ahead-of-un-talks",
       "summary": ""
     },
     {
-      "title": "Cyprus targets July 2027 for full Schengen membership",
-      "link": "https://cyprus-mail.com/2026/12/09/cyprus-targets-july-2027-for-full-schengen-membership",
+      "title": "Power outages: MPs say ‘we’re a third-world country’",
+      "link": "https://cyprus-mail.com/2026/12/10/power-outages-mps-say-were-a-third-world-country",
       "summary": ""
     },
     {
-      "title": "Lidl Cyprus tops Cyprus HR Awards with 21 honours for work-related contributions",
-      "link": "https://cyprus-mail.com/2026/12/09/lidl-cyprus-tops-cyprus-hr-awards-with-21-awards-for-work-related-contributions",
+      "title": "€224 million approved for additional state needs",
+      "link": "https://cyprus-mail.com/2026/12/10/e224-million-approved-for-additional-state-needs",
       "summary": ""
     },
     {
-      "title": "Limassol-Saittas road project of ‘major public interest’",
-      "link": "https://cyprus-mail.com/2026/12/09/limassol-saittas-road-project-of-major-public-interest",
+      "title": "Alleged €30,000 offer to change testimony at centre of Xiourouppas case",
+      "link": "https://cyprus-mail.com/2026/12/10/alleged-e30000-offer-to-change-testimony-at-centre-of-xiourouppas-case",
       "summary": ""
     },
     {
-      "title": "Home energy storage enters public consultation",
-      "link": "https://cyprus-mail.com/2026/12/09/home-energy-storage-enters-public-consultation",
+      "title": "Parliament approves modernisations in family law",
+      "link": "https://cyprus-mail.com/2026/12/10/parliament-approves-modernisations-in-family-law",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Simpler artificial enzyme nearly matches nature's speed at breaking down a damaging molecule",
-    "link": "https://phys.org/news/2026-12-simpler-artificial-enzyme-nature-molecule.html",
-    "summary": "Every organism that breathes oxygen produces a toxic byproduct called superoxide, and life depends on enzymes that destroy it almost as soon as it forms. These enzymes, called superoxide dismutases (SODs), are incredibly fast, eliminating superoxide nearly as quickly as the molecules can bump into one another. Such quick cleanup has long been attributed to the complex protein architecture organisms have evolved over billions of years.",
+    "title": "Scientists convert CO₂ and waste carbon into CO via electrified catalysis",
+    "link": "https://phys.org/news/2026-12-scientists-carbon-electrified-catalysis.html",
+    "summary": "Chinese researchers have developed an electrified catalysis strategy that converts carbon dioxide (CO2) and waste carbon into carbon monoxide (CO), offering a low-carbon method for producing valuable chemical feedstocks and addressing both waste utilization and greenhouse gas mitigation. Their study is published in Chemical Engineering Journal.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-09T16:13:36.435Z"
+  "generated_at": "2026-12-10T16:33:47.012Z"
 }
