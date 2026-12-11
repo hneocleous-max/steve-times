@@ -1,19 +1,19 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "code": 3,
-      "max": 17,
-      "min": 4,
+      "max": 18,
+      "min": 8,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
     },
     "tomorrow": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "code": 3,
       "max": 18,
-      "min": 7,
+      "min": 10,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
@@ -21,63 +21,63 @@
   },
   "local": [
     {
-      "title": "Christodoulides brings ‘concrete new proposals’ to final Guterres meeting",
-      "link": "https://cyprus-mail.com/2026/12/10/christodoulides-brings-concrete-new-proposals-to-final-guterres-meeting",
+      "title": "Larnaca port and marina development announcements set for next week",
+      "link": "https://cyprus-mail.com/2026/12/11/larnaca-port-and-marina-development-announcements-set-for-next-week",
       "summary": ""
     },
     {
-      "title": "Van calling for Christodoulides’ arrest circles New York ahead of UN talks",
-      "link": "https://cyprus-mail.com/2026/12/10/van-calling-for-christodoulides-arrest-circles-new-york-ahead-of-un-talks",
+      "title": "Limassol zoo to be transformed into environmental centre",
+      "link": "https://cyprus-mail.com/2026/12/11/limassol-zoo-to-be-transformed-into-environmental-centre",
       "summary": ""
     },
     {
-      "title": "Power outages: MPs say ‘we’re a third-world country’",
-      "link": "https://cyprus-mail.com/2026/12/10/power-outages-mps-say-were-a-third-world-country",
+      "title": "Nicosia municipality to distribute Christmas gift packages to children",
+      "link": "https://cyprus-mail.com/2026/12/11/nicosia-municipality-to-distribute-christmas-gift-packages-to-children",
       "summary": ""
     },
     {
-      "title": "€224 million approved for additional state needs",
-      "link": "https://cyprus-mail.com/2026/12/10/e224-million-approved-for-additional-state-needs",
+      "title": "€1.83m to upgrade Ledra and Onasagorou streets",
+      "link": "https://cyprus-mail.com/2026/12/11/e1-83m-to-upgrade-ledra-and-onasagorou-streets",
       "summary": ""
     },
     {
-      "title": "Alleged €30,000 offer to change testimony at centre of Xiourouppas case",
-      "link": "https://cyprus-mail.com/2026/12/10/alleged-e30000-offer-to-change-testimony-at-centre-of-xiourouppas-case",
+      "title": "Bank of England set for back-to-back rate hike next week",
+      "link": "https://cyprus-mail.com/2026/12/11/bank-of-england-set-for-back-to-back-rate-hike-next-week",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Scientists uncover genetic 'safety switch' that protects fungi from attacking themselves",
-    "link": "https://phys.org/news/2026-12-scientists-uncover-genetic-safety-fungi.html",
-    "summary": "It has long been known that many organisms can edit their own genetic material, but why they do so is unclear. Publishing in PLoS Biology, a team from Nanjing University in China and the University of Bath in the U.K. has now identified a most unexpected reason for such editing: to prevent an organism from destroying itself by mutation.",
+    "title": "Older LGBTQ+ people face twice the risk of abuse—prevention should be a priority",
+    "link": "https://phys.org/news/2026-12-older-lgbtq-people-abuse-priority.html",
+    "summary": "Older members of the LGBTQ+ community are twice as likely to experience abuse as other New Zealanders in the same age group, according to the first report on the issue.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-10T17:53:35.093Z"
+  "generated_at": "2026-12-11T17:48:47.431Z"
 }
