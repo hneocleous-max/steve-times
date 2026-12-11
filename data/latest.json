@@ -11,44 +11,44 @@
     },
     "tomorrow": {
       "date": "2026-12-12",
-      "code": 3,
+      "code": 80,
       "max": 18,
       "min": 10,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
+      "desc": "Light showers",
+      "icon": "🌦️",
+      "masthead": "Passing showers"
     }
   },
   "local": [
     {
+      "title": "Cyprus News Agency marks 50 years of journalism",
+      "link": "https://cyprus-mail.com/2026/12/11/cyprus-news-agency-marks-50-years-of-journalism",
+      "summary": ""
+    },
+    {
+      "title": "Hanukkah ceremony in Nicosia highlights need to combat antisemitism",
+      "link": "https://cyprus-mail.com/2026/12/11/hanukkah-ceremony-in-nicosia-highlights-need-to-combat-antisemitism",
+      "summary": ""
+    },
+    {
+      "title": "Court to rule on remand of six suspects in staged traffic accident case",
+      "link": "https://cyprus-mail.com/2026/12/11/court-to-rule-on-remand-of-six-suspects-in-staged-traffic-accident-case",
+      "summary": ""
+    },
+    {
+      "title": "Paralimni police station escapee arrested in north",
+      "link": "https://cyprus-mail.com/2026/12/11/paralimni-police-station-escapee-arrested-in-north",
+      "summary": ""
+    },
+    {
       "title": "Larnaca port and marina development announcements set for next week",
       "link": "https://cyprus-mail.com/2026/12/11/larnaca-port-and-marina-development-announcements-set-for-next-week",
-      "summary": ""
-    },
-    {
-      "title": "Limassol zoo to be transformed into environmental centre",
-      "link": "https://cyprus-mail.com/2026/12/11/limassol-zoo-to-be-transformed-into-environmental-centre",
-      "summary": ""
-    },
-    {
-      "title": "Nicosia municipality to distribute Christmas gift packages to children",
-      "link": "https://cyprus-mail.com/2026/12/11/nicosia-municipality-to-distribute-christmas-gift-packages-to-children",
-      "summary": ""
-    },
-    {
-      "title": "€1.83m to upgrade Ledra and Onasagorou streets",
-      "link": "https://cyprus-mail.com/2026/12/11/e1-83m-to-upgrade-ledra-and-onasagorou-streets",
-      "summary": ""
-    },
-    {
-      "title": "Bank of England set for back-to-back rate hike next week",
-      "link": "https://cyprus-mail.com/2026/12/11/bank-of-england-set-for-back-to-back-rate-hike-next-week",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "title": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
       "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
@@ -74,10 +74,10 @@
     }
   ],
   "discovery": {
-    "title": "Older LGBTQ+ people face twice the risk of abuse—prevention should be a priority",
-    "link": "https://phys.org/news/2026-12-older-lgbtq-people-abuse-priority.html",
-    "summary": "Older members of the LGBTQ+ community are twice as likely to experience abuse as other New Zealanders in the same age group, according to the first report on the issue.",
+    "title": "Survey finds high levels of ammonia, phosphates and nitrates across streams in Cambridge",
+    "link": "https://phys.org/news/2026-12-survey-high-ammonia-phosphates-nitrates.html",
+    "summary": "Alarming levels of ammonia, phosphates and nitrates have been detected in Cambridge's precious chalk streams this fall. Analysis by Anglia Ruskin University (ARU) found ammonia levels at one Cambridge location reached more than 40 times the recommended threshold for chalk streams, while concentrations of nitrates and phosphates exceeded recommended levels by more than 10-fold at other local sites.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-11T17:48:47.431Z"
+  "generated_at": "2026-12-11T19:12:21.149Z"
 }
