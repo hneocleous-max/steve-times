@@ -3,7 +3,7 @@
     "today": {
       "date": "2026-12-13",
       "code": 80,
-      "max": 20,
+      "max": 19,
       "min": 9,
       "desc": "Light showers",
       "icon": "🌦️",
@@ -21,28 +21,28 @@
   },
   "local": [
     {
+      "title": "EU’s von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties",
+      "link": "https://cyprus-mail.com/2026/12/13/eus-von-der-leyen-congratulates-new-israeli-pm-eisenkot-says-ready-to-reset-ties",
+      "summary": ""
+    },
+    {
+      "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
+      "link": "https://cyprus-mail.com/2026/12/13/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
+      "summary": ""
+    },
+    {
+      "title": "Hanukkah reveals the complex legacy of Alexander the Great",
+      "link": "https://cyprus-mail.com/2026/12/13/hanukkah-reveals-the-complex-legacy-of-alexander-the-great",
+      "summary": ""
+    },
+    {
+      "title": "Police launch drink/drug driving campaign",
+      "link": "https://cyprus-mail.com/2026/12/13/police-launch-drink-drug-driving-campaign",
+      "summary": ""
+    },
+    {
       "title": "Govt has no right to remain silent about spy van, says Akel",
       "link": "https://cyprus-mail.com/2026/12/13/govt-has-no-right-to-remain-silent-about-spy-van-says-akel",
-      "summary": ""
-    },
-    {
-      "title": "How, by treating only the arm, Europe brought on the far right",
-      "link": "https://cyprus-mail.com/2026/12/13/how-by-treating-only-the-arm-europe-brought-on-the-far-right",
-      "summary": ""
-    },
-    {
-      "title": "Death toll from Serbian blasts rises to 13",
-      "link": "https://cyprus-mail.com/2026/12/13/death-toll-from-serbian-blasts-rises-to-13",
-      "summary": ""
-    },
-    {
-      "title": "More than 60 people help 94-year-old harvest his olive grove",
-      "link": "https://cyprus-mail.com/2026/12/13/more-than-60-people-help-94-year-old-harvest-his-olive-grove",
-      "summary": ""
-    },
-    {
-      "title": "Final discussion of state budget to begin on Monday",
-      "link": "https://cyprus-mail.com/2026/12/13/final-discussion-of-state-budget-to-begin-on-monday",
       "summary": ""
     }
   ],
@@ -58,8 +58,8 @@
       "summary": ""
     },
     {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
@@ -68,16 +68,16 @@
       "summary": ""
     },
     {
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Data center burdens disproportionately fall on communities of color",
-    "link": "https://phys.org/news/2026-12-center-burdens-disproportionately-fall-communities.html",
-    "summary": "Data centers have received lots of attention for their impact on the environment. That includes how much water and energy they consume, the amount of pollution or greenhouse gases they generate, and the kinds of land they are using.",
+    "title": "Why climate impact research systematically underestimates the role of chance",
+    "link": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
+    "summary": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little attention in climate impact research: natural fluctuations within the climate system.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-13T15:42:48.957Z"
+  "generated_at": "2026-12-13T17:14:20.119Z"
 }
