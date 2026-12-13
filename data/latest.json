@@ -1,19 +1,19 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-12",
-      "code": 3,
-      "max": 19,
-      "min": 11,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
-    },
-    "tomorrow": {
       "date": "2026-12-13",
       "code": 80,
-      "max": 19,
-      "min": 8,
+      "max": 20,
+      "min": 9,
+      "desc": "Light showers",
+      "icon": "🌦️",
+      "masthead": "Passing showers"
+    },
+    "tomorrow": {
+      "date": "2026-12-14",
+      "code": 80,
+      "max": 16,
+      "min": 10,
       "desc": "Light showers",
       "icon": "🌦️",
       "masthead": "Passing showers"
@@ -21,63 +21,63 @@
   },
   "local": [
     {
-      "title": "Festive events in Paphos",
-      "link": "https://cyprus-mail.com/2026/12/12/festive-events-in-paphos",
+      "title": "Govt has no right to remain silent about spy van, says Akel",
+      "link": "https://cyprus-mail.com/2026/12/13/govt-has-no-right-to-remain-silent-about-spy-van-says-akel",
       "summary": ""
     },
     {
-      "title": "Gazan infant delivered by C-section after Israeli strike kills mother",
-      "link": "https://cyprus-mail.com/2026/12/12/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother",
+      "title": "How, by treating only the arm, Europe brought on the far right",
+      "link": "https://cyprus-mail.com/2026/12/13/how-by-treating-only-the-arm-europe-brought-on-the-far-right",
       "summary": ""
     },
     {
-      "title": "Founder of Stephanis electronics chain dies aged 91",
-      "link": "https://cyprus-mail.com/2026/12/12/founder-of-stephanis-electronics-chain-dies-aged-91",
+      "title": "Death toll from Serbian blasts rises to 13",
+      "link": "https://cyprus-mail.com/2026/12/13/death-toll-from-serbian-blasts-rises-to-13",
       "summary": ""
     },
     {
-      "title": "‘Reduced to zero’: Belgrade suburb in ruins after deadly explosives factory blast",
-      "link": "https://cyprus-mail.com/2026/12/12/reduced-to-zero-belgrade-suburb-in-ruins-after-deadly-explosives-factory-blast",
+      "title": "More than 60 people help 94-year-old harvest his olive grove",
+      "link": "https://cyprus-mail.com/2026/12/13/more-than-60-people-help-94-year-old-harvest-his-olive-grove",
       "summary": ""
     },
     {
-      "title": "Edek must become a force for change, new party leader says",
-      "link": "https://cyprus-mail.com/2026/12/12/edek-must-become-a-force-for-change-new-party-leader-says",
+      "title": "Final discussion of state budget to begin on Monday",
+      "link": "https://cyprus-mail.com/2026/12/13/final-discussion-of-state-budget-to-begin-on-monday",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "title": "What we know about the deadly Serbia factory blast",
+      "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago, providing snapshot of hominin behavior",
-    "link": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
-    "summary": "The air must have been laden with flies and the odor of rotting flesh. Here along the drying lakeshore, there was food, but also danger.",
+    "title": "Data center burdens disproportionately fall on communities of color",
+    "link": "https://phys.org/news/2026-12-center-burdens-disproportionately-fall-communities.html",
+    "summary": "Data centers have received lots of attention for their impact on the environment. That includes how much water and energy they consume, the amount of pollution or greenhouse gases they generate, and the kinds of land they are using.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-12T17:53:58.175Z"
+  "generated_at": "2026-12-13T15:42:48.957Z"
 }
