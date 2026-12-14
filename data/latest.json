@@ -1,83 +1,83 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "code": 80,
-      "max": 19,
-      "min": 9,
+      "max": 16,
+      "min": 11,
       "desc": "Light showers",
       "icon": "🌦️",
       "masthead": "Passing showers"
     },
     "tomorrow": {
-      "date": "2026-12-14",
-      "code": 80,
-      "max": 16,
-      "min": 10,
-      "desc": "Light showers",
-      "icon": "🌦️",
-      "masthead": "Passing showers"
+      "date": "2026-12-15",
+      "code": 3,
+      "max": 17,
+      "min": 11,
+      "desc": "Overcast",
+      "icon": "☁️",
+      "masthead": "Cloudy skies"
     }
   },
   "local": [
     {
-      "title": "EU’s von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties",
-      "link": "https://cyprus-mail.com/2026/12/13/eus-von-der-leyen-congratulates-new-israeli-pm-eisenkot-says-ready-to-reset-ties",
+      "title": "Nicosia town hall wins international architecture award",
+      "link": "https://cyprus-mail.com/2026/12/14/nicosia-town-hall-wins-international-architecture-award",
       "summary": ""
     },
     {
-      "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
-      "link": "https://cyprus-mail.com/2026/12/13/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
+      "title": "Avakoum monastery trial focuses on financial management and auditing",
+      "link": "https://cyprus-mail.com/2026/12/14/avakoum-monastery-trial-focuses-on-financial-management-and-auditing",
       "summary": ""
     },
     {
-      "title": "Hanukkah reveals the complex legacy of Alexander the Great",
-      "link": "https://cyprus-mail.com/2026/12/13/hanukkah-reveals-the-complex-legacy-of-alexander-the-great",
+      "title": "Kombos: Israeli, Palestinian foreign ministers invited to EU council meeting",
+      "link": "https://cyprus-mail.com/2026/12/14/kombos-israeli-palestinian-foreign-ministers-invited-to-eu-council-meeting",
       "summary": ""
     },
     {
-      "title": "Police launch drink/drug driving campaign",
-      "link": "https://cyprus-mail.com/2026/12/13/police-launch-drink-drug-driving-campaign",
+      "title": "Rough seas thwart GSI survey",
+      "link": "https://cyprus-mail.com/2026/12/14/rough-seas-thwart-gsi-survey",
       "summary": ""
     },
     {
-      "title": "Govt has no right to remain silent about spy van, says Akel",
-      "link": "https://cyprus-mail.com/2026/12/13/govt-has-no-right-to-remain-silent-about-spy-van-says-akel",
+      "title": "New neurology ward and stroke unit inaugurated at Nicosia general hospital",
+      "link": "https://cyprus-mail.com/2026/12/14/new-neurology-ward-and-stroke-unit-inaugurated-at-nicosia-general-hospital",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "What we know about the deadly Serbia factory blast",
-      "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "title": "Burnham says he will call out Putin if he joins G20 via video",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Why climate impact research systematically underestimates the role of chance",
-    "link": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
-    "summary": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little attention in climate impact research: natural fluctuations within the climate system.",
+    "title": "Feed additive can help chickens make better use of feed during heat stress, study finds",
+    "link": "https://phys.org/news/2026-12-additive-chickens-stress.html",
+    "summary": "As summer temperatures rise, keeping chickens healthy and growing becomes more difficult for poultry producers. Heat can cause birds to eat less, grow more slowly and struggle to get the nutrients they need. New research from the University of Kentucky Martin-Gatton College of Agriculture, Food and Environment suggests that adjusting a common feed additive could help producers address some of these problems.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-13T17:14:20.119Z"
+  "generated_at": "2026-12-14T17:00:25.509Z"
 }
