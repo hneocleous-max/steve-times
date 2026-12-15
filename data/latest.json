@@ -1,15 +1,6 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-15",
-      "code": 61,
-      "max": 17,
-      "min": 10,
-      "desc": "Light rain",
-      "icon": "🌦️",
-      "masthead": "Some rain"
-    },
-    "tomorrow": {
       "date": "2026-12-16",
       "code": 80,
       "max": 15,
@@ -17,6 +8,15 @@
       "desc": "Light showers",
       "icon": "🌦️",
       "masthead": "Passing showers"
+    },
+    "tomorrow": {
+      "date": "2026-12-17",
+      "code": 1,
+      "max": 14,
+      "min": 6,
+      "desc": "Mainly clear",
+      "icon": "🌤️",
+      "masthead": "Fine weather"
     }
   },
   "local": [
@@ -26,23 +26,23 @@
       "summary": ""
     },
     {
+      "title": "Court upholds warrant over alleged mouflon and songbird trade",
+      "link": "https://en.philenews.com/local/supreme-court-search-warrant-mouflon-ambelopoulia-limassol-live/",
+      "summary": ""
+    },
+    {
       "title": "Turkey, Turkish Cypriots to sign three-year financial protocols from 2028",
       "link": "https://cyprus-mail.com/2026/12/15/turkey-turkish-cypriots-to-sign-three-year-financial-protocols-from-2028",
       "summary": ""
     },
     {
+      "title": "Russia and Ukraine free 1,000 POWs in US, UAE-mediated swap",
+      "link": "https://en.philenews.com/international/russia-ukraine-prisoner-swap-1000-pows-freed-live/",
+      "summary": ""
+    },
+    {
       "title": "Zelenskiy ‘ready to step aside if Russia stops the war’",
       "link": "https://cyprus-mail.com/2026/12/15/zelenskiy-ready-to-step-aside-if-russia-stops-the-war",
-      "summary": ""
-    },
-    {
-      "title": "Christodoulides wants ‘record growth’ to translate into higher salaries",
-      "link": "https://cyprus-mail.com/2026/12/15/christodoulides-wants-record-growth-to-translate-into-higher-salaries",
-      "summary": ""
-    },
-    {
-      "title": "World leaders chart own course, expose rifts with Trump at G20",
-      "link": "https://cyprus-mail.com/2026/12/15/world-leaders-chart-own-course-expose-rifts-with-trump-at-g20",
       "summary": ""
     }
   ],
@@ -74,10 +74,10 @@
     }
   ],
   "discovery": {
-    "title": "Precision chemistry makes a common plastic more reactive to expand its uses",
-    "link": "https://phys.org/news/2026-12-precision-chemistry-common-plastic-reactive.html",
-    "summary": "Scientists at Lawrence Berkeley National Laboratory (Berkeley Lab) have developed a process that makes polyethylene (PE)—one of the most widely used plastics—easier to convert into versatile products. Their targeted approach could yield new and improved PE materials, boost plastic recyclability and potentially lower manufacturing costs when scaled. The work was recently published in Nature.",
+    "title": "First cell-by-cell comparison of simple and compound leaves offers clues to how leaf shapes evolve",
+    "link": "https://phys.org/news/2026-12-cell-comparison-simple-compound-clues.html",
+    "summary": "Leaves come in two basic forms: simple, with a single blade as in spinach, or compound, divided into separate leaflets as in parsley. For decades, compound leaves have been a model for studying how evolution generates new shapes, but what happens inside the cells of a developing leaf has remained unclear.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-15T21:21:55.636Z"
+  "generated_at": "2026-12-15T22:50:07.483Z"
 }
