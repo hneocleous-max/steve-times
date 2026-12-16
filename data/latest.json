@@ -2,82 +2,82 @@
   "weather": {
     "today": {
       "date": "2026-12-16",
-      "code": 80,
+      "code": 3,
       "max": 15,
-      "min": 10,
-      "desc": "Light showers",
-      "icon": "🌦️",
-      "masthead": "Passing showers"
+      "min": 11,
+      "desc": "Overcast",
+      "icon": "☁️",
+      "masthead": "Cloudy skies"
     },
     "tomorrow": {
       "date": "2026-12-17",
-      "code": 1,
+      "code": 2,
       "max": 14,
-      "min": 6,
-      "desc": "Mainly clear",
-      "icon": "🌤️",
-      "masthead": "Fine weather"
+      "min": 8,
+      "desc": "Partly cloudy",
+      "icon": "⛅",
+      "masthead": "Fair skies"
     }
   },
   "local": [
     {
-      "title": "Cyprus welcomes EU Council position on Turkish accession",
-      "link": "https://cyprus-mail.com/2026/12/15/cyprus-welcomes-eu-council-position-on-turkish-accession",
+      "title": "Keravnos pledges further social support as House approves €14.4bn budget",
+      "link": "https://cyprus-mail.com/2026/12/16/keravnos-pledges-further-social-support-as-house-approves-e14-4bn-budget",
       "summary": ""
     },
     {
-      "title": "Court upholds warrant over alleged mouflon and songbird trade",
-      "link": "https://en.philenews.com/local/supreme-court-search-warrant-mouflon-ambelopoulia-limassol-live/",
+      "title": "Water cut hits 12 streets in Limassol after network fault",
+      "link": "https://en.philenews.com/local/ypsonas-limassol-water-cut-affected-streets/",
       "summary": ""
     },
     {
-      "title": "Turkey, Turkish Cypriots to sign three-year financial protocols from 2028",
-      "link": "https://cyprus-mail.com/2026/12/15/turkey-turkish-cypriots-to-sign-three-year-financial-protocols-from-2028",
+      "title": "Celebrate Christmas with Cyprus wines",
+      "link": "https://cyprus-mail.com/2026/12/16/celebrate-christmas-with-cyprus-wines",
       "summary": ""
     },
     {
-      "title": "Russia and Ukraine free 1,000 POWs in US, UAE-mediated swap",
-      "link": "https://en.philenews.com/international/russia-ukraine-prisoner-swap-1000-pows-freed-live/",
+      "title": "Minthis wins Cyprus’s Best Golf Hotel 2026 at the World Golf Awards",
+      "link": "https://en.philenews.com/insider/minthis-wins-cypruss-best-golf-hotel-2026-at-the-world-golf-awards/",
       "summary": ""
     },
     {
-      "title": "Zelenskiy ‘ready to step aside if Russia stops the war’",
-      "link": "https://cyprus-mail.com/2026/12/15/zelenskiy-ready-to-step-aside-if-russia-stops-the-war",
+      "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
+      "link": "https://cyprus-mail.com/2026/12/16/us-border-patrol-agent-charged-with-murder-in-alex-pretti-killing",
       "summary": ""
     }
   ],
   "world": [
+    {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "summary": ""
+    },
+    {
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "summary": ""
+    },
+    {
+      "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "summary": ""
+    },
     {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
       "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "summary": ""
-    },
-    {
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-      "summary": ""
-    },
-    {
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "summary": ""
-    },
-    {
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "First cell-by-cell comparison of simple and compound leaves offers clues to how leaf shapes evolve",
-    "link": "https://phys.org/news/2026-12-cell-comparison-simple-compound-clues.html",
-    "summary": "Leaves come in two basic forms: simple, with a single blade as in spinach, or compound, divided into separate leaflets as in parsley. For decades, compound leaves have been a model for studying how evolution generates new shapes, but what happens inside the cells of a developing leaf has remained unclear.",
+    "title": "Training alone not enough for older workers in the AI era",
+    "link": "https://phys.org/news/2026-12-older-workers-ai-era.html",
+    "summary": "New research led by Murdoch University has found older workers need meaningful career opportunities, not just upskilling, as workplaces adapt to the rise of artificial intelligence.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-15T22:50:07.483Z"
+  "generated_at": "2026-12-16T13:16:53.827Z"
 }
