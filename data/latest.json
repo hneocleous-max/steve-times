@@ -1,83 +1,83 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "code": 3,
-      "max": 15,
-      "min": 11,
+      "max": 14,
+      "min": 8,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
     },
     "tomorrow": {
-      "date": "2026-12-17",
-      "code": 2,
-      "max": 14,
-      "min": 8,
-      "desc": "Partly cloudy",
-      "icon": "⛅",
-      "masthead": "Fair skies"
+      "date": "2026-12-18",
+      "code": 1,
+      "max": 18,
+      "min": 5,
+      "desc": "Mainly clear",
+      "icon": "🌤️",
+      "masthead": "Fine weather"
     }
   },
   "local": [
     {
-      "title": "Environmental activists claim responsibility for break-in at Melios zoo",
-      "link": "https://cyprus-mail.com/2026/12/16/environmental-activists-claim-responsibility-for-break-in-at-melios-zoo",
+      "title": "Opposition to Iran war puts 65-year US defence bill tradition at risk",
+      "link": "https://cyprus-mail.com/2026/12/17/opposition-to-iran-war-puts-65-year-us-defence-bill-tradition-at-risk",
       "summary": ""
     },
     {
-      "title": "Garbage piles up in Beirut amid disruption to waste collection",
-      "link": "https://en.philenews.com/photos/garbage-piles-up-in-beirut-amid-disruption-to-waste-collection/",
+      "title": "Trump vetoes release of more Epstein files as Congress eyes override",
+      "link": "https://en.philenews.com/international/trump-vetoes-epstein-files-transparency-act-ii-congress-override/",
       "summary": ""
     },
     {
-      "title": "Limassol social supermarket delivers 400 Christmas parcels",
-      "link": "https://cyprus-mail.com/2026/12/16/limassol-social-supermarket-delivers-400-christmas-parcels",
+      "title": "Airlines warn of Christmas travel chaos over EU border system",
+      "link": "https://cyprus-mail.com/2026/12/17/airlines-warn-of-christmas-travel-chaos-over-eu-border-system",
       "summary": ""
     },
     {
-      "title": "Contested Mazotos desalination unit to go ahead, ministry says",
-      "link": "https://en.philenews.com/local/mazotos-desalination-unit-open-tender-law-office-meeting-live/",
+      "title": "MP behind Jesus flag quits party as Fidias alleges threats",
+      "link": "https://en.philenews.com/politics/demetris-baros-quits-direct-democracy-cyprus-fidias-panayiotou/",
       "summary": ""
     },
     {
-      "title": "Man remanded for seven days over suspected insurance scam",
-      "link": "https://cyprus-mail.com/2026/12/16/man-remanded-for-seven-days-over-suspected-insurance-scam",
+      "title": "Outgoing Direct Democracy member Baros accused of intimidation and threats",
+      "link": "https://cyprus-mail.com/2026/12/17/outgoing-direct-democracy-member-baros-accused-of-intimidation-and-threats",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
-      "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Underwater recorders help track giant Amazonian fish",
-    "link": "https://phys.org/news/2026-12-underwater-track-giant-amazonian-fish.html",
-    "summary": "Pirarucu, among the world's largest freshwater fish, may grow up to 10 feet (3 meters) long, yet tracking them in lakes and flooded forests in the Amazon has remained a challenge.",
+    "title": "As US wildfires become more destructive, research helps to protect and repair water systems",
+    "link": "https://phys.org/news/2026-12-wildfires-destructive.html",
+    "summary": "Over the past decade, dozens of wildfires across the U.S. have damaged public water systems, leaving many towns with undrinkable water for months or years. At the sites of the most destructive of these fires, Purdue University professor Andrew Whelton and his students have helped communities identify water contaminants and determine the best way to restore their water systems.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-16T14:06:07.858Z"
+  "generated_at": "2026-12-17T08:11:03.489Z"
 }
