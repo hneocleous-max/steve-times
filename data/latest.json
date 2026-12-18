@@ -1,83 +1,83 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
+      "code": 0,
+      "max": 17,
+      "min": 4,
+      "desc": "Clear skies",
+      "icon": "☀️",
+      "masthead": "Fine weather"
+    },
+    "tomorrow": {
+      "date": "2026-12-19",
       "code": 3,
-      "max": 14,
-      "min": 8,
+      "max": 16,
+      "min": 5,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
-    },
-    "tomorrow": {
-      "date": "2026-12-18",
-      "code": 1,
-      "max": 18,
-      "min": 5,
-      "desc": "Mainly clear",
-      "icon": "🌤️",
-      "masthead": "Fine weather"
     }
   },
   "local": [
     {
-      "title": "Ferrari F1 team needs leadership, not big names, says CEO Vigna",
-      "link": "https://cyprus-mail.com/2026/12/17/ferrari-f1-team-needs-leadership-not-big-names-says-ceo-vigna",
+      "title": "Live music events not to miss",
+      "link": "https://cyprus-mail.com/2026/12/18/live-music-events-not-to-miss",
       "summary": ""
     },
     {
-      "title": "Cyprus, UK to boost student opportunities as fees talks continue",
-      "link": "https://en.philenews.com/politics/cyprus-uk-strategic-dialogue-chevening-erasmus-tuition-fees/",
+      "title": "Republicans defy Trump as Congress overrides Epstein files veto",
+      "link": "https://en.philenews.com/international/epstein-files-congress-overrides-trump-veto-justice-department-court/",
       "summary": ""
     },
     {
-      "title": "Power cuts a measure of last resort, says transmission system operator",
-      "link": "https://cyprus-mail.com/2026/12/17/power-cuts-a-measure-of-last-resort-says-transmission-system-operator",
+      "title": "Switzerland donates over €60k to Committee on Missing Persons",
+      "link": "https://cyprus-mail.com/2026/12/18/switzerland-donates-over-e60k-to-committee-on-missing-persons",
       "summary": ""
     },
     {
-      "title": "Far-right activist Tommy Robinson avoids jail for harassing journalists over Cyprus story",
-      "link": "https://en.philenews.com/international/tommy-robinson-suspended-sentence-harassing-journalists-cyprus/",
+      "title": "Car overturns on Larnaca–Famagusta motorway, driver taken to hospital",
+      "link": "https://en.philenews.com/local/larnaca-famagusta-motorway-livadia-exit-car-overturns-driver-hospital/",
       "summary": ""
     },
     {
-      "title": "Jayson Tatum’s 36 points propel Celtics to 7th straight win",
-      "link": "https://cyprus-mail.com/2026/12/17/jayson-tatums-36-points-propel-celtics-to-7th-straight-win",
+      "title": "Cyprus records fourth successive annual decline in industrial output",
+      "link": "https://cyprus-mail.com/2026/12/18/cyprus-records-fourth-successive-annual-decline-in-industrial-output",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Trump vetoes Epstein files bill minutes before deadline",
-      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "As US wildfires become more destructive, research helps to protect and repair water systems",
-    "link": "https://phys.org/news/2026-12-wildfires-destructive.html",
-    "summary": "Over the past decade, dozens of wildfires across the U.S. have damaged public water systems, leaving many towns with undrinkable water for months or years. At the sites of the most destructive of these fires, Purdue University professor Andrew Whelton and his students have helped communities identify water contaminants and determine the best way to restore their water systems.",
+    "title": "Researcher takes second-ever eDNA sample at the North Pole",
+    "link": "https://phys.org/news/2026-12-edna-sample-north-pole.html",
+    "summary": "Only two scientists have taken eDNA samples from North Pole waters, and one of them is FIU marine biologist Diego Cardeñosa, who collected his samples earlier this year. Standing on sea ice at the geographic North Pole, where every time zone on Earth meets and the sun never sets, he lowered a pump into the Arctic Ocean and filtered 50 liters (13 gallons) of water through a coaster-sized piece of paper 44 times over 18 days.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-17T09:28:39.201Z"
+  "generated_at": "2026-12-18T07:52:55.310Z"
 }
