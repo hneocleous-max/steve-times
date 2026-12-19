@@ -1,19 +1,19 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-18",
-      "code": 0,
-      "max": 17,
-      "min": 4,
-      "desc": "Clear skies",
-      "icon": "☀️",
-      "masthead": "Fine weather"
-    },
-    "tomorrow": {
       "date": "2026-12-19",
       "code": 3,
       "max": 16,
-      "min": 5,
+      "min": 4,
+      "desc": "Overcast",
+      "icon": "☁️",
+      "masthead": "Cloudy skies"
+    },
+    "tomorrow": {
+      "date": "2026-12-20",
+      "code": 3,
+      "max": 17,
+      "min": 7,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
@@ -21,63 +21,63 @@
   },
   "local": [
     {
-      "title": "Lidl Cyprus generated €143m for economy and supported 2,100 jobs in 2025",
-      "link": "https://cyprus-mail.com/2026/12/18/lidl-cyprus-generated-e143m-for-economy-and-supported-2100-jobs-in-2025",
+      "title": "Cyprus Business Now: CBC governor, economy, gaming, BoC, National Bank, Lidl",
+      "link": "https://cyprus-mail.com/2026/12/19/cyprus-business-now-cbc-governor-economy-gaming-boc-national-bank-lidl",
       "summary": ""
     },
     {
-      "title": "‘Offered a job, not a war’: Southeast Asians duped into Russia’s fight",
-      "link": "https://en.philenews.com/international/offered-a-job-not-a-war-southeast-asians-duped-into-russias-fight/",
+      "title": "At 97, Andreas Christofi is the last enclaved Greek Cypriot in occupied Ayios Andronikos",
+      "link": "https://en.philenews.com/local/at-97-andreas-christofi-is-the-last-enclaved-greek-cypriot-in-occupied-ayios-andronikos/",
       "summary": ""
     },
     {
-      "title": "Govt heralds Cyprus as a ‘regional hub for search and rescue’",
-      "link": "https://cyprus-mail.com/2026/12/18/govt-heralds-cyprus-as-a-regional-hub-for-search-and-rescue",
+      "title": "Companies urged to explain intangible assets more clearly to investors",
+      "link": "https://cyprus-mail.com/2026/12/19/companies-urged-to-explain-intangible-assets-more-clearly-to-investors",
       "summary": ""
     },
     {
-      "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
-      "link": "https://en.philenews.com/international/saudi-economy-reckons-with-impact-of-war-as-houthis-attack-landmark-towers/",
+      "title": "Erdogan proposed four-way Cyprus meeting but dropped plan after EU participation request",
+      "link": "https://en.philenews.com/politics/erdogan-four-way-cyprus-meeting-christodoulides-guterres-erhurman-eu/",
       "summary": ""
     },
     {
-      "title": "Ten migrants die as dinghy hits rocks off Italy’s Lampedusa",
-      "link": "https://cyprus-mail.com/2026/12/18/ten-migrants-die-as-dinghy-hits-rocks-off-italys-lampedusa",
+      "title": "European banks receive clarity on ratings without state support",
+      "link": "https://cyprus-mail.com/2026/12/19/european-banks-receive-clarity-on-ratings-without-state-support",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "We've never seen this many cyber-attacks. This is why they're happening",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Researcher takes second-ever eDNA sample at the North Pole",
-    "link": "https://phys.org/news/2026-12-edna-sample-north-pole.html",
-    "summary": "Only two scientists have taken eDNA samples from North Pole waters, and one of them is FIU marine biologist Diego Cardeñosa, who collected his samples earlier this year. Standing on sea ice at the geographic North Pole, where every time zone on Earth meets and the sun never sets, he lowered a pump into the Arctic Ocean and filtered 50 liters (13 gallons) of water through a coaster-sized piece of paper 44 times over 18 days.",
+    "title": "Most small near-Earth asteroids are spinning wildly fast",
+    "link": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
+    "summary": "Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They're often depicted that way in videos, and for the bigger examples in the solar system, that image is largely correct. But at smaller scales, the rules change completely, at least according to a study published in Astronomy & Astrophysics earlier this year by astronomers using the newly commissioned Two-meter Twin Telescope (TTT) at the Teide Observatory in Spain. According to the paper, the vast majority of small asteroids near Earth are rotating extremely quickly.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-18T09:18:58.397Z"
+  "generated_at": "2026-12-19T07:35:52.859Z"
 }
