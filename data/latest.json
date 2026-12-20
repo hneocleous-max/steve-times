@@ -1,18 +1,18 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "code": 3,
-      "max": 16,
-      "min": 4,
+      "max": 17,
+      "min": 6,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
     },
     "tomorrow": {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "code": 3,
-      "max": 17,
+      "max": 18,
       "min": 7,
       "desc": "Overcast",
       "icon": "☁️",
@@ -21,63 +21,63 @@
   },
   "local": [
     {
-      "title": "Over €21,000 seized in Larnaca drug raid",
-      "link": "https://cyprus-mail.com/2026/12/19/over-e21000-seized-in-larnaca-drug-raid",
+      "title": "Pillar Two’s global minimum tax: reflections from the first compliance cycle",
+      "link": "https://cyprus-mail.com/2026/12/20/pillar-twos-global-minimum-tax-reflections-from-the-first-compliance-cycle",
       "summary": ""
     },
     {
-      "title": "Cold nights and frost persist in Cyprus as temperatures set to rise gradually",
-      "link": "https://en.philenews.com/local/cold-nights-and-frost-persist-in-cyprus-as-temperatures-set-to-rise-gradually/",
+      "title": "AKEL to weigh presidential contenders before year-end as alliance talks continue",
+      "link": "https://en.philenews.com/politics/akel-2028-presidential-election-candidates-progressive-alliance-talks/",
       "summary": ""
     },
     {
-      "title": "Eight arrested in overnight police operations",
-      "link": "https://cyprus-mail.com/2026/12/19/eight-arrested-in-overnight-police-operations-7",
+      "title": "Cyprus Business Now: weekly wrap-up",
+      "link": "https://cyprus-mail.com/2026/12/20/cyprus-business-now-weekly-wrap-up-192",
       "summary": ""
     },
     {
-      "title": "Pentagon reviews military options for Cuba as Havana steps up defences",
-      "link": "https://en.philenews.com/international/us-pentagon-military-plans-cuba-havana-defence-preparations/",
+      "title": "Dario Di Vietri: Making even the most familiar melody feel like it’s being heard for the first time",
+      "link": "https://en.philenews.com/whats-on/dario-di-vietri-making-even-the-most-familiar-melody-feel-like-its-being-heard-for-the-first-time-live/",
       "summary": ""
     },
     {
-      "title": "EU services exports reach €1.63 trillion as trade surplus hits €145bn",
-      "link": "https://cyprus-mail.com/2026/12/19/eu-services-exports-reach-e1-63-trillion-as-trade-surplus-hits-e145bn",
+      "title": "Europe must unlock private capital to compete in advanced technology, ECB argues",
+      "link": "https://cyprus-mail.com/2026/12/20/europe-must-unlock-private-capital-to-compete-in-advanced-technology-ecb-argues",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Chinese premiere of Dune: Part Three cancelled",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "US says thousands of Somali refugees could be deported",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Most small near-Earth asteroids are spinning wildly fast",
-    "link": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
-    "summary": "Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They're often depicted that way in videos, and for the bigger examples in the solar system, that image is largely correct. But at smaller scales, the rules change completely, at least according to a study published in Astronomy & Astrophysics earlier this year by astronomers using the newly commissioned Two-meter Twin Telescope (TTT) at the Teide Observatory in Spain. According to the paper, the vast majority of small asteroids near Earth are rotating extremely quickly.",
+    "title": "Digital transformation together with eco-innovation improves company productivity",
+    "link": "https://phys.org/news/2026-12-digital-eco-company-productivity.html",
+    "summary": "Digital transformation and sustainability are playing an increasingly important role in corporate strategies. However, most research analyzing their impact on productivity has examined these two factors separately. But what happens when the potential of both together is analyzed?",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-19T08:58:57.950Z"
+  "generated_at": "2026-12-20T07:44:48.036Z"
 }
