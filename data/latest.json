@@ -1,15 +1,6 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-20",
-      "code": 3,
-      "max": 17,
-      "min": 6,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
-    },
-    "tomorrow": {
       "date": "2026-12-21",
       "code": 3,
       "max": 18,
@@ -17,67 +8,76 @@
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
+    },
+    "tomorrow": {
+      "date": "2026-12-22",
+      "code": 3,
+      "max": 18,
+      "min": 8,
+      "desc": "Overcast",
+      "icon": "☁️",
+      "masthead": "Cloudy skies"
     }
   },
   "local": [
     {
-      "title": "Inside the guarded bunker building Europe’s digital euro",
-      "link": "https://cyprus-mail.com/2026/12/20/italian-data-centre-prepares-for-hackers-as-europe-builds-digital-euro",
+      "title": "CITEA proposes €100m in 100 days as part of €1bn AI plan for Cyprus",
+      "link": "https://cyprus-mail.com/2026/12/21/citea-proposes-e100m-in-100-days-as-part-of-e1bn-ai-plan-for-cyprus",
       "summary": ""
     },
     {
-      "title": "Melania Trump demands apology from Republican congressman over Epstein files claims",
-      "link": "https://en.philenews.com/international/melania-trump-thomas-massie-apology-epstein-files-claims/",
+      "title": "Demetris Demetriou – Chief of Wholesale Banking, Bank of Cyprus: A fresh perspective on corporate banking",
+      "link": "https://en.philenews.com/insider/demetris-demetriou-chief-of-wholesale-banking-bank-of-cyprus-a-fresh-perspective-on-corporate-banking/",
       "summary": ""
     },
     {
-      "title": "EU regulator calls for fairer competition between trading platforms",
-      "link": "https://cyprus-mail.com/2026/12/20/eu-regulator-calls-for-fairer-competition-between-trading-platforms",
+      "title": "EKO ‘Smile & Win’ competition: fourth winner walks away with Mercedes-Benz GLC 300e",
+      "link": "https://cyprus-mail.com/2026/12/21/eko-smile-win-competition-fourth-winner-walks-away-with-mercedes-benz-glc-300e",
       "summary": ""
     },
     {
-      "title": "Cyprus proposes extending deadline for 2026 tax returns to January 2028",
-      "link": "https://en.philenews.com/insider/cyprus-tax-returns-2026-filing-deadline-january-2028-tax-for-all/",
+      "title": "Geroskipou Christmas train could become permanent tourist service",
+      "link": "https://en.philenews.com/insider/geroskipou-christmas-train-permanent-tourist-service/",
       "summary": ""
     },
     {
-      "title": "Pillar Two’s global minimum tax: reflections from the first compliance cycle",
-      "link": "https://cyprus-mail.com/2026/12/20/pillar-twos-global-minimum-tax-reflections-from-the-first-compliance-cycle",
+      "title": "Limassol’s next big tourism attraction could be a bus ride",
+      "link": "https://cyprus-mail.com/2026/12/21/limassols-next-big-tourism-attraction-could-be-a-bus-ride",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Dozens injured as Israel anti-government protests turn violent",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "title": "Four Seasons singer Frankie Valli has died aged 92",
+      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Digital transformation together with eco-innovation improves company productivity",
-    "link": "https://phys.org/news/2026-12-digital-eco-company-productivity.html",
-    "summary": "Digital transformation and sustainability are playing an increasingly important role in corporate strategies. However, most research analyzing their impact on productivity has examined these two factors separately. But what happens when the potential of both together is analyzed?",
+    "title": "Meet the parents: Three-quarters of parents OK with their teen bringing a date to a holiday gathering",
+    "link": "https://phys.org/news/2026-12-parents-quarters-teen-date-holiday.html",
+    "summary": "The holidays can bring a new guest to the family dinner table: a teenager's significant other.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-20T09:09:43.189Z"
+  "generated_at": "2026-12-21T08:34:47.917Z"
 }
