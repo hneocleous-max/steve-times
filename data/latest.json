@@ -1,18 +1,18 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "code": 3,
       "max": 18,
-      "min": 7,
+      "min": 8,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
     },
     "tomorrow": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "code": 3,
-      "max": 18,
+      "max": 19,
       "min": 8,
       "desc": "Overcast",
       "icon": "☁️",
@@ -21,63 +21,63 @@
   },
   "local": [
     {
-      "title": "Quanloop Limited granted CySEC investment firm licence as it sets sights on EU expansion",
-      "link": "https://cyprus-mail.com/2026/12/21/quanloop-limited-granted-cysec-investment-firm-licence-as-it-sets-sights-on-eu-expansion",
+      "title": "Alysson brace gives Emery’s 10-man Villa early Christmas present at Chelsea",
+      "link": "https://cyprus-mail.com/2026/12/22/alysson-brace-gives-emerys-10-man-villa-early-christmas-present-at-chelsea",
       "summary": ""
     },
     {
-      "title": "Man remanded over Ypsonas souvlaki shop arson after alleged threats",
-      "link": "https://en.philenews.com/local/ypsonas-souvlaki-shop-arson-46-year-old-remanded/",
+      "title": "Cyprus seeks legal solution to avoid €50m pension reform cost",
+      "link": "https://en.philenews.com/insider/cyprus-pension-reform-legal-solution-50-million-cost/",
       "summary": ""
     },
     {
-      "title": "Cyprus and China eye deeper ties in shipping and shipbuilding",
-      "link": "https://cyprus-mail.com/2026/12/21/cyprus-and-china-eye-deeper-ties-in-shipping-and-shipbuilding",
+      "title": "Strong property sales do not mean affordable homes",
+      "link": "https://cyprus-mail.com/2026/12/22/strong-property-sales-do-not-mean-affordable-homes",
       "summary": ""
     },
     {
-      "title": "Fishermen work as moderate to heavy rain expected in Banda Aceh",
-      "link": "https://en.philenews.com/photos/fishermen-work-as-moderate-to-heavy-rain-expected-in-banda-aceh/",
+      "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+      "link": "https://en.philenews.com/international/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/",
       "summary": ""
     },
     {
-      "title": "Pope Leo urges Vatican cardinals to act decisively on sexual abuse by clergy",
-      "link": "https://cyprus-mail.com/2026/12/21/pope-leo-urges-vatican-cardinals-to-act-decisively-on-sexual-abuse-by-clergy",
+      "title": "A modern Cinderella musical comedy brings Christmas magic",
+      "link": "https://cyprus-mail.com/2026/12/22/a-modern-cinderella-musical-comedy-brings-christmas-magic",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Many at Stanford want to know why a  student charged with rape returned to class",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Two catalysts, one precise transformation: Rethinking asymmetric chemical synthesis",
-    "link": "https://phys.org/news/2026-12-catalysts-precise-rethinking-asymmetric-chemical.html",
-    "summary": "Many pharmaceutical compounds contain amino acid derivatives, which are important building blocks in medicinal chemistry. These molecules can exist in two forms that are mirror images of each other, much like our right and left hands. While these forms have the same chemical composition, their biological properties may differ. Therefore, producing the desired mirror-image form is important when synthesizing these pharmaceutical compounds.",
+    "title": "El Niño watch: The impacts around the world this week",
+    "link": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
+    "summary": "This week's deadly floods in Ecuador and Tanzania, drought emergency in Fiji and unusual warmth in Thailand serve as another reminder of the destructive potential of this record-breaking El Niño.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-21T10:17:06.870Z"
+  "generated_at": "2026-12-22T08:36:25.081Z"
 }
