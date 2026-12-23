@@ -1,15 +1,6 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-22",
-      "code": 3,
-      "max": 18,
-      "min": 8,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
-    },
-    "tomorrow": {
       "date": "2026-12-23",
       "code": 3,
       "max": 19,
@@ -17,67 +8,76 @@
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
+    },
+    "tomorrow": {
+      "date": "2026-12-24",
+      "code": 3,
+      "max": 20,
+      "min": 12,
+      "desc": "Overcast",
+      "icon": "☁️",
+      "masthead": "Cloudy skies"
     }
   },
   "local": [
     {
-      "title": "Capital Group raises indirect stake in Eurobank to 5.36 per cent",
-      "link": "https://cyprus-mail.com/2026/12/22/capital-group-raises-indirect-stake-in-eurobank-to-5-36-per-cent",
+      "title": "Negotiators meet to review next steps",
+      "link": "https://cyprus-mail.com/2026/12/23/negotiators-meet-to-review-next-steps",
       "summary": ""
     },
     {
-      "title": "Argentine court to deliver verdict in Maradona homicide trial",
-      "link": "https://en.philenews.com/international/argentine-court-to-deliver-verdict-in-maradona-homicide-trial/",
+      "title": "Cyprus was Predator surveillance operations hub, messages to Greek intelligence suggest",
+      "link": "https://en.philenews.com/local/predator-case-files-cypriot-aide-greek-intelligence-dilian/",
       "summary": ""
     },
     {
-      "title": "Limassol-based tech distributor Asbis sees revenues surge to $1.03bn in November",
-      "link": "https://cyprus-mail.com/2026/12/22/limassol-based-tech-distributor-asbis-sees-revenues-surge-to-1-03bn-in-november",
+      "title": "New European success for University of Limassol: UoL joins PATH-OUT project",
+      "link": "https://cyprus-mail.com/2026/12/23/new-european-success-for-university-of-limassol-uol-joins-path-out-project",
       "summary": ""
     },
     {
-      "title": "Italy’s opposition agrees common platform to challenge Meloni in 2027 election",
-      "link": "https://en.philenews.com/international/italys-opposition-agrees-common-platform-to-challenge-meloni-in-2027-election/",
+      "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
+      "link": "https://en.philenews.com/international/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks/",
       "summary": ""
     },
     {
-      "title": "Man, 22, remanded over alleged rape after Nicosia party",
-      "link": "https://en.philenews.com/local/nicosia-alleged-rape-party-man-remanded/",
+      "title": "The Christmas Witch: children’s theatre with heartfelt message",
+      "link": "https://cyprus-mail.com/2026/12/23/the-christmas-witch-childrens-theatre-with-heartfelt-message",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "India bans foreigners from joining anti-government protests",
-      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Traffic NO<sub>2</sub> pollution has halved in UK cities in a decade",
-    "link": "https://phys.org/news/2026-12-traffic-nosub2sub-pollution-halved-uk.html",
-    "summary": "Traffic-related nitrogen dioxide (NO2) in U.K. and western continental European cities has declined by roughly 5% per year relative to 2015 levels, according to new research.",
+    "title": "Tax credits for low-income workers show no link to heavier drinking",
+    "link": "https://phys.org/news/2026-12-tax-credits-income-workers-link.html",
+    "summary": "In 2017, a study in Contemporary Economic Policy found that more generous state tax credits for low-income working individuals are associated with slightly less, not more, at-home alcohol buying.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-22T09:57:20.959Z"
+  "generated_at": "2026-12-23T08:29:55.222Z"
 }
