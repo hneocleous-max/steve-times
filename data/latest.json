@@ -1,83 +1,83 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "code": 3,
-      "max": 19,
-      "min": 9,
+      "max": 21,
+      "min": 12,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
     },
     "tomorrow": {
-      "date": "2026-12-24",
-      "code": 3,
-      "max": 20,
+      "date": "2026-12-25",
+      "code": 45,
+      "max": 21,
       "min": 12,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
+      "desc": "Foggy",
+      "icon": "🌫️",
+      "masthead": "Fog about"
     }
   },
   "local": [
     {
-      "title": "Ownership of Varosha hotel transferred to authorities in north",
-      "link": "https://cyprus-mail.com/2026/12/23/ownership-of-varosha-hotel-transferred-to-authorities-in-north",
+      "title": "Tiger plans to use money list exemption to play more events in 2027",
+      "link": "https://cyprus-mail.com/2026/12/24/tiger-plans-to-use-money-list-exemption-to-play-more-events-in-2027",
       "summary": ""
     },
     {
-      "title": "Things to do on Wednesday, December 24",
-      "link": "https://en.philenews.com/whats-on/whats-on-cyprus-23-december-2026/",
+      "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
+      "link": "https://en.philenews.com/international/nepal-flood-death-toll-reaches-4568-as-hundreds-missing-declared-dead/",
       "summary": ""
     },
     {
-      "title": "Business services account for almost half of Cyprus’ total supply",
-      "link": "https://cyprus-mail.com/2026/12/23/business-services-account-for-almost-half-of-cyprus-total-supply",
+      "title": "Ronaldo strikes as Al Nassr win Saudi Super Cup",
+      "link": "https://cyprus-mail.com/2026/12/24/toney-eclipses-ronaldos-saudi-pro-league-scoring-milestone",
       "summary": ""
     },
     {
-      "title": "Illegal meat crackdown before Christmas uncovers slaughterhouse in Aradippou",
-      "link": "https://en.philenews.com/local/illegal-slaughterhouse-aradippou-lambs-seized-larnaca/",
+      "title": "Experts warn of shrinking civic freedoms in Cyprus: “Democracy needs dissent” according to experts",
+      "link": "https://en.philenews.com/politics/cyprus-shrinking-civic-space-experts-democracy/",
       "summary": ""
     },
     {
-      "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
-      "link": "https://cyprus-mail.com/2026/12/23/portugal-puts-cyber-crisis-office-on-alert-as-ai-driven-attacks-surge",
+      "title": "First time at a wrestling show? What to expect at Absolution II",
+      "link": "https://cyprus-mail.com/2026/12/24/first-time-at-a-wrestling-show-what-to-expect-at-absolution-ii",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Tax credits for low-income workers show no link to heavier drinking",
-    "link": "https://phys.org/news/2026-12-tax-credits-income-workers-link.html",
-    "summary": "In 2017, a study in Contemporary Economic Policy found that more generous state tax credits for low-income working individuals are associated with slightly less, not more, at-home alcohol buying.",
+    "title": "Arizona to host a rapid-response sterile fly facility to fight flesh-eating screwworm",
+    "link": "https://phys.org/news/2026-12-arizona-host-rapid-response-sterile.html",
+    "summary": "The U.S. Department of Agriculture said Wednesday that the next line of defense in the battle against the New World screwworm outbreak will be in Arizona, with a new sterile fly dispersal center filling a geographic gap as the agency works to eradicate the flesh-eating parasite.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-23T09:43:40.934Z"
+  "generated_at": "2026-12-24T08:28:32.856Z"
 }
