@@ -11,18 +11,28 @@
     },
     "tomorrow": {
       "date": "2026-12-26",
-      "code": 45,
+      "code": 80,
       "max": 20,
-      "min": 10,
-      "desc": "Foggy",
-      "icon": "🌫️",
-      "masthead": "Fog about"
+      "min": 11,
+      "desc": "Light showers",
+      "icon": "🌦️",
+      "masthead": "Passing showers"
     }
   },
   "local": [
     {
-      "title": "One arrested in nationwide police operations",
-      "link": "https://cyprus-mail.com/2026/12/25/one-arrested-in-nationwide-police-operations",
+      "title": "Pope Leo sounds alarm about AI in Christmas sermon",
+      "link": "https://cyprus-mail.com/2026/12/25/pope-leo-sounds-alarm-about-ai-in-christmas-sermon",
+      "summary": ""
+    },
+    {
+      "title": "Police weigh migrant shipwreck or missing person scenarios for Protaras body",
+      "link": "https://en.philenews.com/local/protaras-unidentified-mans-body-dna-tests-police-investigation/",
+      "summary": ""
+    },
+    {
+      "title": "Shorter PSL season, family time lure Marsh away from IPL",
+      "link": "https://cyprus-mail.com/2026/12/25/shorter-psl-season-family-time-lure-marsh-away-from-ipl",
       "summary": ""
     },
     {
@@ -31,18 +41,8 @@
       "summary": ""
     },
     {
-      "title": "Man injured in knife attack and robbery in Nicosia",
-      "link": "https://cyprus-mail.com/2026/12/25/man-injured-in-knife-attack-and-robbery-in-nicosia",
-      "summary": ""
-    },
-    {
-      "title": "How Cyprus can turn its small size into an advantage in the AI race",
-      "link": "https://en.philenews.com/insider/cyprus-ai-technology-small-country-competitive-advantage/",
-      "summary": ""
-    },
-    {
-      "title": "Japan agrees record $10 bln in US troop hosting payment",
-      "link": "https://cyprus-mail.com/2026/12/25/japan-agrees-record-10-bln-in-us-troop-hosting-payment",
+      "title": "A very entangled Christmas: how quantum physics could help Santa deliver the goods",
+      "link": "https://cyprus-mail.com/2026/12/25/a-very-entangled-christmas-how-quantum-physics-could-help-santa-deliver-the-goods",
       "summary": ""
     }
   ],
@@ -79,5 +79,5 @@
     "summary": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active black hole. The discovery paper was posted to the arXiv preprint server on Dec. 8.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-25T08:44:20.567Z"
+  "generated_at": "2026-12-25T10:03:02.614Z"
 }
