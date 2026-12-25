@@ -1,19 +1,19 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-24",
-      "code": 3,
+      "date": "2026-12-25",
+      "code": 80,
       "max": 21,
       "min": 12,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
+      "desc": "Light showers",
+      "icon": "🌦️",
+      "masthead": "Passing showers"
     },
     "tomorrow": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "code": 45,
-      "max": 21,
-      "min": 12,
+      "max": 20,
+      "min": 10,
       "desc": "Foggy",
       "icon": "🌫️",
       "masthead": "Fog about"
@@ -21,63 +21,63 @@
   },
   "local": [
     {
-      "title": "Greek tech group brings AI drones to Cyprus under new distribution pact",
-      "link": "https://cyprus-mail.com/2026/12/24/greek-tech-group-brings-ai-drones-to-cyprus-under-new-distribution-pact",
+      "title": "One arrested in nationwide police operations",
+      "link": "https://cyprus-mail.com/2026/12/25/one-arrested-in-nationwide-police-operations",
       "summary": ""
     },
     {
-      "title": "Things to do on Thursday, December 24",
-      "link": "https://en.philenews.com/whats-on/things-to-do-on-thursday-december-24/",
+      "title": "Man, 22, injured in reported knife attack and robbery in Nicosia",
+      "link": "https://en.philenews.com/local/nicosia-knife-attack-robbery-22-year-old-man/",
       "summary": ""
     },
     {
-      "title": "Greek energy group targets Cyprus laboratory testing market",
-      "link": "https://cyprus-mail.com/2026/12/24/greek-energy-group-targets-cyprus-laboratory-testing-market",
+      "title": "Man injured in knife attack and robbery in Nicosia",
+      "link": "https://cyprus-mail.com/2026/12/25/man-injured-in-knife-attack-and-robbery-in-nicosia",
       "summary": ""
     },
     {
-      "title": "Stomach bug? Stay out of the kitchen for 48 hours",
-      "link": "https://en.philenews.com/local/norovirus-flu-christmas-cyprus-48-hour-rule/",
+      "title": "How Cyprus can turn its small size into an advantage in the AI race",
+      "link": "https://en.philenews.com/insider/cyprus-ai-technology-small-country-competitive-advantage/",
       "summary": ""
     },
     {
-      "title": "ECM Partners completes strategic investment in Cyprus fintech payabl.",
-      "link": "https://cyprus-mail.com/2026/12/24/ecm-partners-completes-strategic-investment-in-cyprus-fintech-payabl",
+      "title": "Japan agrees record $10 bln in US troop hosting payment",
+      "link": "https://cyprus-mail.com/2026/12/25/japan-agrees-record-10-bln-in-us-troop-hosting-payment",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "US and China agree to extend trade truce by six months",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Arizona to host a rapid-response sterile fly facility to fight flesh-eating screwworm",
-    "link": "https://phys.org/news/2026-12-arizona-host-rapid-response-sterile.html",
-    "summary": "The U.S. Department of Agriculture said Wednesday that the next line of defense in the battle against the New World screwworm outbreak will be in Arizona, with a new sterile fly dispersal center filling a geographic gap as the agency works to eradicate the flesh-eating parasite.",
+    "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
+    "link": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+    "summary": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active black hole. The discovery paper was posted to the arXiv preprint server on Dec. 8.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-24T09:58:59.382Z"
+  "generated_at": "2026-12-25T08:44:20.567Z"
 }
