@@ -1,15 +1,6 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-26",
-      "code": 3,
-      "max": 20,
-      "min": 11,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
-    },
-    "tomorrow": {
       "date": "2026-12-27",
       "code": 95,
       "max": 16,
@@ -17,67 +8,76 @@
       "desc": "Thunderstorms",
       "icon": "⛈️",
       "masthead": "Stormy weather"
+    },
+    "tomorrow": {
+      "date": "2026-12-28",
+      "code": 80,
+      "max": 19,
+      "min": 10,
+      "desc": "Light showers",
+      "icon": "🌦️",
+      "masthead": "Passing showers"
     }
   },
   "local": [
     {
-      "title": "Firefighters rescue trapped horse in Paphos village",
-      "link": "https://cyprus-mail.com/2026/12/26/firefighters-rescue-trapped-horse-in-paphos-village",
+      "title": "Artificial intelligence seen as key to Cyprus becoming regional energy hub",
+      "link": "https://cyprus-mail.com/2026/12/27/ai-seen-as-key-to-cyprus-becoming-regional-energy-hub",
       "summary": ""
     },
     {
-      "title": "Cyprus’ fireworks imports fall by 60.8 per cent",
-      "link": "https://cyprus-mail.com/2026/12/26/cyprus-fireworks-imports-fall-by-60-8-per-cent",
+      "title": "CySEC urges Cyprus crypto firms to strengthen safeguards against financial crime",
+      "link": "https://cyprus-mail.com/2026/12/27/cysec-urges-crypto-businesses-to-strengthen-safeguards-against-financial-crime",
       "summary": ""
     },
     {
-      "title": "A minute with: Fay Ralli, artist, illustrator",
-      "link": "https://cyprus-mail.com/2026/12/26/a-minute-with-fay-ralli-artist-illustrator",
+      "title": "Cyprus Business Now: weekly wrap-up",
+      "link": "https://cyprus-mail.com/2026/12/27/cyprus-business-now-weekly-wrap-up-193",
       "summary": ""
     },
     {
-      "title": "Kyiv hit by missiles after Christmas ceasefire, one person killed",
-      "link": "https://cyprus-mail.com/2026/12/26/kyiv-hit-by-missiles-after-christmas-ceasefire-one-person-killed",
+      "title": "Israeli military kills Hezbollah commander, group says",
+      "link": "https://cyprus-mail.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says",
       "summary": ""
     },
     {
-      "title": "Love might really be all we need",
-      "link": "https://cyprus-mail.com/2026/12/26/love-might-really-be-all-we-need",
+      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+      "link": "https://cyprus-mail.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "summary": ""
+    },
+    {
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "summary": ""
+    },
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "summary": ""
+    },
+    {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "summary": ""
-    },
-    {
-      "title": "China warns of global economic chaos over US chip law",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "summary": ""
-    },
-    {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "summary": ""
-    },
-    {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
-    "link": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
-    "summary": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
+    "title": "Brazil swelters under intense Christmas Day heat wave",
+    "link": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+    "summary": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-26T09:36:25.592Z"
+  "generated_at": "2026-12-27T08:27:17.880Z"
 }
