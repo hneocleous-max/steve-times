@@ -1,15 +1,6 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-28",
-      "code": 80,
-      "max": 19,
-      "min": 9,
-      "desc": "Light showers",
-      "icon": "🌦️",
-      "masthead": "Passing showers"
-    },
-    "tomorrow": {
       "date": "2026-12-29",
       "code": 3,
       "max": 18,
@@ -17,67 +8,76 @@
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
+    },
+    "tomorrow": {
+      "date": "2026-12-30",
+      "code": 1,
+      "max": 17,
+      "min": 7,
+      "desc": "Mainly clear",
+      "icon": "🌤️",
+      "masthead": "Fine weather"
     }
   },
   "local": [
     {
-      "title": "Cypriot banking ‘strongly shielded against cyberattacks’",
-      "link": "https://cyprus-mail.com/2026/12/28/cypriot-banking-strongly-shielded-against-cyberattacks",
+      "title": "Drone attack kills Indian seafarer in Strait of Hormuz",
+      "link": "https://cyprus-mail.com/2026/12/29/drone-attack-kills-indian-seafarer-in-strait-of-hormuz",
       "summary": ""
     },
     {
-      "title": "Four CSE-listed firms issue mixed profit outlooks for 2026",
-      "link": "https://cyprus-mail.com/2026/12/28/four-cse-listed-firms-issue-mixed-profit-outlooks-for-2026",
+      "title": "Final performance for the Lazy Dragon",
+      "link": "https://cyprus-mail.com/2026/12/29/final-performance-for-the-lazy-dragon",
       "summary": ""
     },
     {
-      "title": "MHV shareholders approve €101.41m share issue to Prodea",
-      "link": "https://cyprus-mail.com/2026/12/28/mhv-shareholders-approve-e101-41m-share-issue-to-prodea",
+      "title": "No Famagusta housing scheme applicants excluded over licensing delays",
+      "link": "https://cyprus-mail.com/2026/12/29/no-famagusta-housing-scheme-applicants-excluded-over-licensing-delays",
       "summary": ""
     },
     {
-      "title": "Limassol mural mocks Vasiliko affair",
-      "link": "https://cyprus-mail.com/2026/12/28/limassol-mural-mocks-vasiliko-affair",
+      "title": "German rescuers race to find six in rubble of collapsed building",
+      "link": "https://cyprus-mail.com/2026/12/29/german-rescuers-race-to-find-six-in-rubble-of-collapsed-building",
       "summary": ""
     },
     {
-      "title": "Cyprus-based Astarta completes sale of 4,000 hectares of Ukrainian farmland",
-      "link": "https://cyprus-mail.com/2026/12/28/cyprus-based-astarta-completes-sale-of-4000-hectares-of-ukrainian-farmland",
+      "title": "Police warn of WhatsApp scammers impersonating officers",
+      "link": "https://cyprus-mail.com/2026/12/29/police-warn-of-whatsapp-scammers-impersonating-officers",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "ISS astronauts partially repair cooling system during second spacewalk",
-    "link": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html",
-    "summary": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, NASA said.",
+    "title": "AI models boost early warning of grasshopper plagues",
+    "link": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+    "summary": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing early-warning models.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-28T11:01:19.446Z"
+  "generated_at": "2026-12-29T09:15:16.288Z"
 }
