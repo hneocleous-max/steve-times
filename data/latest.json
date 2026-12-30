@@ -1,19 +1,19 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-29",
-      "code": 3,
-      "max": 18,
-      "min": 8,
-      "desc": "Overcast",
-      "icon": "☁️",
-      "masthead": "Cloudy skies"
-    },
-    "tomorrow": {
       "date": "2026-12-30",
-      "code": 1,
+      "code": 2,
       "max": 17,
       "min": 7,
+      "desc": "Partly cloudy",
+      "icon": "⛅",
+      "masthead": "Fair skies"
+    },
+    "tomorrow": {
+      "date": "2026-12-31",
+      "code": 1,
+      "max": 18,
+      "min": 5,
       "desc": "Mainly clear",
       "icon": "🌤️",
       "masthead": "Fine weather"
@@ -21,63 +21,63 @@
   },
   "local": [
     {
-      "title": "Tiger Woods sidesteps Riviera questions; could Genesis move to PGA National?",
-      "link": "https://cyprus-mail.com/2026/12/29/tiger-woods-sidesteps-riviera-questions-could-genesis-move-to-pga-national",
+      "title": "Public hospitals ‘managing’ seasonal virus surge",
+      "link": "https://cyprus-mail.com/2026/12/30/public-hospitals-managing-seasonal-virus-surge",
       "summary": ""
     },
     {
-      "title": "South Korea says 398,000 foreigners’ personal information leaked in website hacks",
-      "link": "https://cyprus-mail.com/2026/12/29/south-korea-says-398000-foreigners-personal-information-leaked-in-website-hacks",
+      "title": "Consumer finance in Cyprus and the EU: Key priorities for 2027",
+      "link": "https://cyprus-mail.com/2026/12/30/consumer-finance-in-cyprus-and-the-eu-key-priorities-for-2027",
       "summary": ""
     },
     {
-      "title": "Pensioners’ choir brings festive cheer to the elderly",
-      "link": "https://cyprus-mail.com/2026/12/29/pensioners-choir-brings-festive-cheer-to-the-elderly",
+      "title": "Youth Board sacks Yiannakis over forged degree",
+      "link": "https://cyprus-mail.com/2026/12/30/youth-board-sacks-yiannakis-over-forged-degree",
       "summary": ""
     },
     {
-      "title": "President condemns violations of state sovereignty following US attack on Cuba",
-      "link": "https://cyprus-mail.com/2026/12/29/president-condemns-violations-of-state-sovereignty-following-us-attack-on-cuba",
+      "title": "Do you need a VPN when travelling with an eSIM?",
+      "link": "https://cyprus-mail.com/2026/12/30/do-you-need-a-vpn-when-travelling-with-an-esim",
       "summary": ""
     },
     {
-      "title": "Petrolina expects significantly higher profits in 2026",
-      "link": "https://cyprus-mail.com/2026/12/29/petrolina-expects-significantly-higher-profits-in-2026",
+      "title": "Turkey says its Russian S-400 defence systems have left the country",
+      "link": "https://cyprus-mail.com/2026/12/30/turkey-says-its-russian-s-400-defence-systems-have-left-the-country",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "New cell-level mapping links mitochondrial shape changes to gene expression",
-    "link": "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html",
-    "summary": "Mitochondria—the well-known powerhouses of the cell—can show variations in their size and shape under disease-induced stress. Researchers at Nagoya University in Japan have developed a new method that links mitochondrial shape with gene expression in the same individual human neural cells, paving the way for enhanced identification of disease-associated cellular changes.",
+    "title": "Astronomers just doubled the number of known transiting exocomet systems",
+    "link": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
+    "summary": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we've been able to detect them around other stars.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-29T10:39:04.898Z"
+  "generated_at": "2026-12-30T09:05:37.733Z"
 }
