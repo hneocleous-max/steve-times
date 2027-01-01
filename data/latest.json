@@ -2,18 +2,18 @@
   "weather": {
     "today": {
       "date": "2027-01-01",
-      "code": 2,
-      "max": 17,
+      "code": 3,
+      "max": 18,
       "min": 5,
-      "desc": "Partly cloudy",
-      "icon": "⛅",
-      "masthead": "Fair skies"
+      "desc": "Overcast",
+      "icon": "☁️",
+      "masthead": "Cloudy skies"
     },
     "tomorrow": {
       "date": "2027-01-02",
       "code": 3,
       "max": 18,
-      "min": 8,
+      "min": 7,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
@@ -21,34 +21,34 @@
   },
   "local": [
     {
-      "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
-      "link": "https://cyprus-mail.com/2027/01/01/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks",
+      "title": "What was your Cyprus vibe for 2026?",
+      "link": "https://cyprus-mail.com/2027/01/01/what-was-your-cyprus-vibe-for-2026",
       "summary": ""
     },
     {
-      "title": "Pyrgos village council building damaged by explosion",
-      "link": "https://cyprus-mail.com/2027/01/01/pyrgos-village-council-building-damaged-by-explosion",
+      "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+      "link": "https://cyprus-mail.com/2027/01/01/deep-snow-bad-weather-hamper-rescue-efforts-at-indian-kashmir-avalanche-site",
       "summary": ""
     },
     {
-      "title": "Drunk driver found to be five times over legal limit",
-      "link": "https://cyprus-mail.com/2027/01/01/drunk-driver-found-to-be-five-times-over-legal-limit",
+      "title": "Pope warns against ‘worship of power’ in New Year homily",
+      "link": "https://cyprus-mail.com/2027/01/01/pope-warns-against-worship-of-power-in-new-year-homily",
       "summary": ""
     },
     {
-      "title": "Startup ecosystems need more than public funding, expert says",
-      "link": "https://cyprus-mail.com/2027/01/01/startup-ecosystems-need-more-than-public-funding-expert-says",
+      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+      "link": "https://cyprus-mail.com/2027/01/01/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
       "summary": ""
     },
     {
-      "title": "Cypriot dead after Turkey bus crash",
-      "link": "https://cyprus-mail.com/2027/01/01/cypriot-dead-after-turkey-bus-crash",
+      "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
+      "link": "https://cyprus-mail.com/2027/01/01/israeli-strikes-kill-12-people-in-gaza-palestinian-officials-say",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
       "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
@@ -63,13 +63,13 @@
       "summary": ""
     },
     {
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
@@ -79,5 +79,5 @@
     "summary": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2027-01-01T09:28:25.888Z"
+  "generated_at": "2027-01-01T10:50:49.704Z"
 }
