@@ -1,19 +1,19 @@
 {
   "weather": {
     "today": {
-      "date": "2026-12-31",
-      "code": 1,
-      "max": 18,
+      "date": "2027-01-01",
+      "code": 2,
+      "max": 17,
       "min": 5,
-      "desc": "Mainly clear",
-      "icon": "🌤️",
-      "masthead": "Fine weather"
+      "desc": "Partly cloudy",
+      "icon": "⛅",
+      "masthead": "Fair skies"
     },
     "tomorrow": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "code": 3,
       "max": 18,
-      "min": 6,
+      "min": 8,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
@@ -21,63 +21,63 @@
   },
   "local": [
     {
-      "title": "Logicom forecasts improved operating performance in 2026",
-      "link": "https://cyprus-mail.com/2026/12/31/logicom-forecasts-improved-operating-performance-in-2026",
+      "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+      "link": "https://cyprus-mail.com/2027/01/01/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks",
       "summary": ""
     },
     {
-      "title": "Russian Cypriot indicted over Beirut blast",
-      "link": "https://cyprus-mail.com/2026/12/31/russian-cypriot-indicted-over-beirut-blast",
+      "title": "Pyrgos village council building damaged by explosion",
+      "link": "https://cyprus-mail.com/2027/01/01/pyrgos-village-council-building-damaged-by-explosion",
       "summary": ""
     },
     {
-      "title": "Man shoots dead a nine-year-old Roma girl in Hungary",
-      "link": "https://cyprus-mail.com/2026/12/31/man-shoots-dead-a-nine-year-old-roma-girl-in-hungary",
+      "title": "Drunk driver found to be five times over legal limit",
+      "link": "https://cyprus-mail.com/2027/01/01/drunk-driver-found-to-be-five-times-over-legal-limit",
       "summary": ""
     },
     {
-      "title": "Xiourouppas released for threatening Limassol nightclub owner",
-      "link": "https://cyprus-mail.com/2026/12/31/xiourouppas-released-for-threatening-limassol-nightclub-owner",
+      "title": "Startup ecosystems need more than public funding, expert says",
+      "link": "https://cyprus-mail.com/2027/01/01/startup-ecosystems-need-more-than-public-funding-expert-says",
       "summary": ""
     },
     {
-      "title": "Iran says new US attack would threaten the whole region",
-      "link": "https://cyprus-mail.com/2026/12/31/iran-says-new-us-attack-would-threaten-the-whole-region",
+      "title": "Cypriot dead after Turkey bus crash",
+      "link": "https://cyprus-mail.com/2027/01/01/cypriot-dead-after-turkey-bus-crash",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "Dozens feared dead after avalanche buries Kashmir village",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Study identifies invasive plants that can intensify wildfires in Chile",
-    "link": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
-    "summary": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
+    "title": "Turning plants into efficient biofactories",
+    "link": "https://phys.org/news/2026-12-efficient-biofactories.html",
+    "summary": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2026-12-31T10:27:16.515Z"
+  "generated_at": "2027-01-01T09:28:25.888Z"
 }
