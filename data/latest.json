@@ -1,19 +1,19 @@
 {
   "weather": {
     "today": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "code": 3,
       "max": 18,
-      "min": 5,
+      "min": 8,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
     },
     "tomorrow": {
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "code": 3,
       "max": 18,
-      "min": 7,
+      "min": 10,
       "desc": "Overcast",
       "icon": "☁️",
       "masthead": "Cloudy skies"
@@ -21,63 +21,63 @@
   },
   "local": [
     {
-      "title": "What was your Cyprus vibe for 2026?",
-      "link": "https://cyprus-mail.com/2027/01/01/what-was-your-cyprus-vibe-for-2026",
+      "title": "Greece deploys frigate to Cyprus after ‘threats’ to Limassol",
+      "link": "https://cyprus-mail.com/2027/01/02/greece-deploys-frigate-to-cyprus-after-threats-to-limassol",
       "summary": ""
     },
     {
-      "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
-      "link": "https://cyprus-mail.com/2027/01/01/deep-snow-bad-weather-hamper-rescue-efforts-at-indian-kashmir-avalanche-site",
+      "title": "US intelligence chiefs say Iran accelerating chemical weapons development",
+      "link": "https://cyprus-mail.com/2027/01/02/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development",
       "summary": ""
     },
     {
-      "title": "Pope warns against ‘worship of power’ in New Year homily",
-      "link": "https://cyprus-mail.com/2027/01/01/pope-warns-against-worship-of-power-in-new-year-homily",
+      "title": "IMF identifies hidden risks in AI-driven economic forecasting",
+      "link": "https://cyprus-mail.com/2027/01/02/imf-identifies-hidden-risks-in-ai-driven-economic-forecasting",
       "summary": ""
     },
     {
-      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-      "link": "https://cyprus-mail.com/2027/01/01/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+      "title": "Engelbert Humperdinck in Cyprus for first time",
+      "link": "https://cyprus-mail.com/2027/01/02/engelbert-humperdinck-in-cyprus-for-first-time",
       "summary": ""
     },
     {
-      "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
-      "link": "https://cyprus-mail.com/2027/01/01/israeli-strikes-kill-12-people-in-gaza-palestinian-officials-say",
+      "title": "‘Missile threat’ concludes at Akrotiri",
+      "link": "https://cyprus-mail.com/2027/01/02/missile-threat-declared-at-akrotiri",
       "summary": ""
     }
   ],
   "world": [
     {
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
       "summary": ""
     },
     {
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "summary": ""
     }
   ],
   "discovery": {
-    "title": "Turning plants into efficient biofactories",
-    "link": "https://phys.org/news/2026-12-efficient-biofactories.html",
-    "summary": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
+    "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+    "link": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+    "summary": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be published on Jan. 1 in Science Advances, reports that soluble bacterial components directly alter circadian rhythms, shifting the internal timing of mammalian cells by hours.",
     "source": "https://phys.org/rss-feed/"
   },
-  "generated_at": "2027-01-01T10:50:49.704Z"
+  "generated_at": "2027-01-02T08:53:09.446Z"
 }
